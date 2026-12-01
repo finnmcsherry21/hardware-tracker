@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Arduino Nano",
+    "quantity": 2,
+    "comment": "Example item - delete me",
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "SG90 servo",
+    "quantity": 4,
+    "comment": "Example item - delete me",
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "M3x8 socket head screw",
+    "quantity": 25,
+    "comment": "Example item - delete me",
+    "updated": "2026-12-01"
+  }
+]
