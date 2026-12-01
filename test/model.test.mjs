@@ -1,0 +1,62 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { createRequire } from "node:module";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+
+const require = createRequire(import.meta.url);
+const model = require("../model.js");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+test("seed file matches the serializer", () => {
+  const file = fs.readFileSync(path.join(root, "inventory.json"), "utf8");
+  assert.equal(file, model.serialize(model.SEED));
+  assert.deepEqual(model.normalize(model.SEED), model.SEED);
+});
+
+test("parseQuantity accepts whole numbers and rejects the rest", () => {
+  assert.equal(model.parseQuantity(0), 0);
+  assert.equal(model.parseQuantity(12), 12);
+  assert.equal(model.parseQuantity(" 4 "), 4);
+  assert.equal(model.parseQuantity("02"), 2);
+  assert.equal(model.parseQuantity(-1), null);
+  assert.equal(model.parseQuantity(1.5), null);
+  assert.equal(model.parseQuantity("1.0"), null);
+  assert.equal(model.parseQuantity(""), null);
+  assert.equal(model.parseQuantity("nope"), null);
+});
+
+test("names collapse whitespace and duplicates ignore case", () => {
+  assert.equal(model.cleanName("  SG90   servo "), "SG90 servo");
+  const items = model.normalize(model.SEED);
+  assert.equal(model.duplicateOf(items, " arduino   nano ").name, "Arduino Nano");
+  assert.equal(model.duplicateOf(items, "bolt"), null);
+});
+
+test("normalize rejects a bad file and keeps a hand-written part", () => {
+  assert.throws(() => model.normalize({ name: "nope" }), /list of parts/);
+  assert.throws(() => model.parseInventory("{"), /valid JSON/);
+  assert.throws(() => model.normalize([{ name: "Bolt", quantity: -2, comment: "" }]), /whole number/);
+  const parsed = model.normalize([{ name: "  M3 nut ", quantity: "8", comment: " spare " }]);
+  assert.deepEqual(parsed, [{ name: "M3 nut", quantity: 8, comment: "spare", updated: "" }]);
+  assert.equal(model.serialize(parsed).includes("updated"), false);
+});
+
+test("dates", () => {
+  assert.equal(model.isIsoDate("2026-12-01"), true);
+  assert.equal(model.isIsoDate("2026-02-31"), false);
+  assert.equal(model.isIsoDate("2024-02-29"), true);
+  assert.equal(model.isIsoDate("2025-02-29"), false);
+  assert.equal(model.today(new Date(2026, 0, 5)), "2026-01-05");
+});
+
+test("search matches name or comment", () => {
+  const [nano, servo, screw] = model.SEED;
+  assert.equal(model.matches(nano, " NANO "), true);
+  assert.equal(model.matches(servo, "sg90"), true);
+  assert.equal(model.matches(screw, "socket head"), true);
+  assert.equal(model.matches(screw, "delete me"), true);
+  assert.equal(model.matches(nano, "servo"), false);
+  assert.equal(model.matches(nano, "   "), true);
+});
