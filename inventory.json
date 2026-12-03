@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "name": "Soldering iron",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "From Q-Ming",
+    "updated": "2026-12-02"
+  }
+]
