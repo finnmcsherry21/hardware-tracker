@@ -206,14 +206,14 @@
 
   function updateSectionText() {
     var info = model.sectionInfo(activeSection);
-    var noun = activeSection === "gear" ? "gear" : info.one;
+    var noun = info.one;
     addSubmit.textContent = "Add " + noun;
     addHeading.textContent = "Add " + noun;
     addName.placeholder = info.example;
     searchLabel.textContent = "Search " + info.label.toLowerCase();
     listEl.setAttribute("aria-label", info.label);
     emptyEl.textContent =
-      "No " + info.label.toLowerCase() + " yet. Add " + (activeSection === "gear" ? "some" : "one") + " above.";
+      "No " + info.label.toLowerCase() + " yet. Add one above.";
   }
 
   function updateCount() {

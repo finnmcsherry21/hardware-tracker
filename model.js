@@ -11,9 +11,10 @@
   var SECTIONS = [
     { id: "parts", label: "Parts", one: "part", many: "parts", example: "e.g. M3x8 socket head screw" },
     { id: "tools", label: "Tools", one: "tool", many: "tools", example: "e.g. Soldering iron" },
-    { id: "gear", label: "Gear", one: "item", many: "items", example: "e.g. Bench power supply" },
   ];
   var DEFAULT_SECTION = "parts";
+  // Older files and browser copies may still say "gear" (a section that was removed). Load those as tools.
+  var RETIRED_SECTIONS = { gear: "tools" };
 
   var SEED = [
     {
@@ -46,7 +47,7 @@
     },
     {
       name: "Safety glasses",
-      section: "gear",
+      section: "tools",
       quantity: 2,
       comment: "Example item - delete me",
       updated: "2026-12-01",
@@ -66,6 +67,7 @@
     if (typeof value !== "string") return null;
     var key = value.trim().toLowerCase();
     if (!key) return DEFAULT_SECTION;
+    if (Object.prototype.hasOwnProperty.call(RETIRED_SECTIONS, key)) return RETIRED_SECTIONS[key];
     for (var i = 0; i < SECTIONS.length; i++) {
       var s = SECTIONS[i];
       if (key === s.id || key === s.label.toLowerCase() || key === s.one || key === s.id.replace(/s$/, "")) return s.id;
@@ -149,7 +151,7 @@
       }
       var section = parseSection(row.section);
       if (section === null) {
-        throw new Error(where + ' ("' + name + '") has a section that should be parts, tools, or gear.');
+        throw new Error(where + ' ("' + name + '") has a section that should be parts or tools.');
       }
       var updated = "";
       if (row.updated != null && row.updated !== "") {

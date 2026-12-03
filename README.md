@@ -1,10 +1,9 @@
 # Hardware tracker
 
-A single-page list of what you have for Arduino and mechatronics projects, in three sections:
+A single-page list of what you have for Arduino and mechatronics projects, in two sections:
 
 - **Parts** — things that go into a build: boards, servos, screws, wire.
 - **Tools** — things you build with: soldering iron, multimeter, crimpers.
-- **Gear** — everything else on the bench: power supply, safety glasses, storage bins.
 
 Each entry has a name, a quantity, and a comment.
 
@@ -101,7 +100,7 @@ To update the repo by hand: on GitHub, open `inventory.json`, click the pencil, 
 ```
 
 - **name** — what you call it. Required. Names are unique across all sections.
-- **section** — `parts`, `tools`, or `gear`. An entry without one counts as `parts`, so older files still load.
+- **section** — `parts` or `tools`. An entry without one counts as `parts`, so older files still load. An entry that says `gear` (an older section) loads as `tools`.
 - **quantity** — how many you have. A whole number, 0 or more.
 - **comment** — any short note. `""` if you have nothing to say.
 - **updated** — the date the page last changed that part, `YYYY-MM-DD`. The page fills this in. You don't edit it.
@@ -116,7 +115,7 @@ If the repository is public, anyone can read the file. They cannot change it wit
 
 ## Using the page
 
-- Pick **Parts**, **Tools**, or **Gear** at the top. The page remembers the last one you used.
+- Pick **Parts** or **Tools** at the top. The page remembers the last one you used.
 - Add an item with the form. It goes into the section you're on. Be specific: `M3x8 socket head screw`, `Arduino Nano`, `SG90 servo`.
 - The search box filters the current section by name and comment as you type. If nothing matches but something in another section does, the page says where.
 - To move an item to another section, use the menu next to **Delete**.

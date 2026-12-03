@@ -16,23 +16,24 @@ test("inventory.json is valid and the examples round-trip", () => {
   assert.deepEqual(model.parseInventory(model.serialize(model.SEED)), model.SEED);
 });
 
-test("sections: parts, tools, gear, and old files default to parts", () => {
-  assert.deepEqual(model.SECTIONS.map((s) => s.id), ["parts", "tools", "gear"]);
+test("sections: parts and tools; old files default to parts, old gear loads as tools", () => {
+  assert.deepEqual(model.SECTIONS.map((s) => s.id), ["parts", "tools"]);
   assert.equal(model.parseSection(undefined), "parts");
   assert.equal(model.parseSection(""), "parts");
   assert.equal(model.parseSection(" Tools "), "tools");
   assert.equal(model.parseSection("tool"), "tools");
-  assert.equal(model.parseSection("GEAR"), "gear");
+  assert.equal(model.parseSection("GEAR"), "tools");
+  assert.equal(model.normalize([{ name: "Glasses", section: "gear", quantity: 1 }])[0].section, "tools");
   assert.equal(model.parseSection("part"), "parts");
   assert.equal(model.parseSection("snacks"), null);
   assert.equal(model.parseSection(3), null);
   const [old] = model.normalize([{ name: "M3 nut", quantity: 8, comment: "" }]);
   assert.equal(old.section, "parts");
-  assert.throws(() => model.normalize([{ name: "x", section: "snacks", quantity: 1 }]), /parts, tools, or gear/);
+  assert.throws(() => model.normalize([{ name: "x", section: "snacks", quantity: 1 }]), /parts or tools/);
   const text = model.serialize([{ name: "Multimeter", section: "Tool", quantity: 1, comment: "" }]);
   assert.match(text, /"section": "tools"/);
   assert.equal(model.countLabel("tools", 1), "1 tool");
-  assert.equal(model.countLabel("gear", 3), "3 items");
+  assert.equal(model.countLabel("tools", 3), "3 tools");
   assert.equal(model.countLabel("parts", 0), "0 parts");
 });
 

@@ -32,7 +32,8 @@ test("the page is a static site with the editing controls", () => {
   ]) {
     assert.match(html, new RegExp('id="' + id + '"'));
   }
-  for (const section of ["parts", "tools", "gear"]) {
+  assert.doesNotMatch(html, /data-section="gear"/);
+  for (const section of ["parts", "tools"]) {
     assert.match(html, new RegExp('data-section="' + section + '"'));
   }
   assert.match(html, /styles\.css/);
