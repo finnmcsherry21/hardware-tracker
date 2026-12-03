@@ -1,5 +1,12 @@
 [
   {
+    "name": "Non-electrical tape roll",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "blue",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Binary Button",
     "section": "parts",
     "quantity": 3,
