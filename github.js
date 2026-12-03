@@ -8,6 +8,9 @@
   "use strict";
 
   var API_BASE = "https://api.github.com";
+  // Browsers refuse keepalive requests whose bodies add up to more than 64 KiB.
+  // Stay under that, and send bigger saves as normal requests instead.
+  var KEEPALIVE_LIMIT = 60000;
 
   function GitHubError(message, status) {
     var err = new Error(message);
@@ -153,13 +156,15 @@
       branch: options.branch || "main",
     };
     if (sha) body.sha = sha;
+    var json = JSON.stringify(body);
+    var keepalive = !!options.keepalive && json.length <= KEEPALIVE_LIMIT;
     var init = {
       method: "PUT",
       headers: buildHeaders(options.token, true),
-      body: JSON.stringify(body),
-      keepalive: !!options.keepalive,
+      body: json,
+      keepalive: keepalive,
     };
-    if (!options.keepalive && typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
+    if (!keepalive && typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
       init.signal = AbortSignal.timeout(20000);
     }
     return doFetch(contentsUrl(options), init);
@@ -170,24 +175,24 @@
     if (typeof options.content !== "string") {
       throw GitHubError("Nothing to save.", 0);
     }
-    var existing = null;
-    try {
-      existing = await fetchInventoryFile(options);
-    } catch (err) {
-      if (!err || err.status !== 404) throw err;
-    }
-    if (existing && existing.text === options.content) {
-      return { sha: existing.sha, unchanged: true, created: false };
+    async function latestOrNull() {
+      try {
+        return await fetchInventoryFile(options);
+      } catch (err) {
+        if (!err || err.status !== 404) throw err;
+        return null;
+      }
     }
 
     async function once(sha, allowRetry) {
       var res = await putContents(options, sha);
-      if (res.status === 409 && allowRetry) {
-        var latest = await fetchInventoryFile(options);
-        if (latest.text === options.content) {
+      // 409: the sha is out of date. 422: GitHub wanted a sha (or a different one).
+      if ((res.status === 409 || res.status === 422) && allowRetry) {
+        var latest = await latestOrNull();
+        if (latest && latest.text === options.content) {
           return { sha: latest.sha, unchanged: true, created: false };
         }
-        return once(latest.sha, false);
+        return once(latest ? latest.sha : null, false);
       }
       if (res.status !== 200 && res.status !== 201) {
         await readError(res, "Couldn't find inventory.json on that branch.");
@@ -197,11 +202,19 @@
       return { sha: nextSha, unchanged: false, created: res.status === 201 };
     }
 
+    // With the sha from the last load or save, this is a single PUT, which matters when the tab is closing.
+    if (options.sha) return once(options.sha, true);
+
+    var existing = await latestOrNull();
+    if (existing && existing.text === options.content) {
+      return { sha: existing.sha, unchanged: true, created: false };
+    }
     return once(existing ? existing.sha : null, true);
   }
 
   return {
     GitHubError: GitHubError,
+    KEEPALIVE_LIMIT: KEEPALIVE_LIMIT,
     encodeBase64: encodeBase64,
     decodeBase64: decodeBase64,
     explainGitHubError: explainGitHubError,

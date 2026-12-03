@@ -24,6 +24,9 @@
   var statusOverride = "";
   var saving = false;
   var pending = false;
+  var pendingKeepalive = false;
+  // The sha of inventory.json as last loaded or saved. Lets a save skip the extra lookup.
+  var knownSha = "";
   var saveTimer = 0;
   var hideFlushStarted = false;
   var armed = null;
@@ -596,6 +599,7 @@
     if (!getToken() || !dirty) return;
     if (saving) {
       pending = true;
+      pendingKeepalive = pendingKeepalive || !!keepalive;
       return;
     }
     var snapshot = model.serialize(items);
@@ -603,15 +607,17 @@
     setMode("saving");
     try {
       var target = effectiveRepo();
-      await github.saveInventoryFile({
+      var result = await github.saveInventoryFile({
         owner: target.owner,
         repo: target.repo,
         branch: target.branch,
         path: target.path,
         token: getToken(),
         content: snapshot,
+        sha: knownSha || undefined,
         keepalive: keepalive,
       });
+      knownSha = (result && result.sha) || "";
       if (model.serialize(items) !== snapshot) {
         pending = true;
       } else {
@@ -630,8 +636,10 @@
     } finally {
       saving = false;
       if (pending) {
+        var nextKeepalive = keepalive || pendingKeepalive;
         pending = false;
-        await flushSave(keepalive);
+        pendingKeepalive = false;
+        await flushSave(nextKeepalive);
       }
     }
   }
@@ -740,6 +748,7 @@
       } catch (err) {
         if (!err || err.status !== 404) throw err;
       }
+      knownSha = file ? file.sha : "";
       if (!storageSet(TOKEN_KEY, candidate) || !storeRepo(target)) {
         resultMessage("This browser didn't store the token. Private mode can block that.", "error");
         return;
@@ -826,6 +835,7 @@
       items = model.parseInventory(file.text);
       dirty = false;
       savedText = model.serialize(items);
+      knownSha = file.sha;
       storeRepo(target);
       writeCache();
       searchEl.value = "";
@@ -1013,6 +1023,7 @@
 
   forgetButton.addEventListener("click", function () {
     storageRemove(TOKEN_KEY);
+    knownSha = "";
     fillRepoForm();
     resultMessage("Token forgotten on this browser.", "ok");
     if (dirty) setMode("local");
@@ -1079,6 +1090,7 @@
           token: token,
         });
         useItems(model.parseInventory(file.text), false);
+        knownSha = file.sha;
         setNotice("");
         setMode("saved", "Loaded from GitHub");
         return;

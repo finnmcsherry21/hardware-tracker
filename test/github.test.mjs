@@ -195,6 +195,56 @@ test("a stale sha is retried once and the latest text is kept", async () => {
   }
 });
 
+test("a known sha saves with one PUT, and a stale one recovers", async () => {
+  const mock = await startMock();
+  const target = {
+    apiBase: mock.apiBase,
+    owner: "finnmcsherry21",
+    repo: "hardware-tracker",
+    branch: "main",
+    path: "inventory.json",
+    token: "github_pat_test_token_value",
+  };
+  try {
+    const first = await github.saveInventoryFile({ ...target, content: "[]\n" });
+    const before = mock.calls.length;
+    const second = await github.saveInventoryFile({ ...target, content: model.serialize(model.SEED), sha: first.sha });
+    const used = mock.calls.slice(before).map((call) => call.method);
+    assert.deepEqual(used, ["PUT"]);
+    assert.equal((await github.fetchInventoryFile(target)).text, model.serialize(model.SEED));
+
+    // Someone else committed since: the remembered sha is stale.
+    const stale = second.sha;
+    await github.saveInventoryFile({ ...target, content: "[]\n", sha: second.sha });
+    const third = await github.saveInventoryFile({ ...target, content: model.serialize(model.SEED), sha: stale });
+    assert.equal(third.unchanged, false);
+    assert.equal((await github.fetchInventoryFile(target)).text, model.serialize(model.SEED));
+  } finally {
+    await mock.close();
+  }
+});
+
+test("keepalive is only used when the save fits under the browser limit", async () => {
+  const seen = [];
+  const fetchImpl = async (url, init = {}) => {
+    seen.push({ method: init.method || "GET", keepalive: !!init.keepalive, size: init.body ? init.body.length : 0 });
+    if ((init.method || "GET") === "PUT") {
+      return new Response(JSON.stringify({ content: { sha: "next" } }), { status: 200 });
+    }
+    return new Response("{}", { status: 404 });
+  };
+  const target = { owner: "o", repo: "r", branch: "main", path: "inventory.json", token: "github_pat_x", fetchImpl, sha: "abc" };
+  await github.saveInventoryFile({ ...target, content: "[]\n", keepalive: true });
+  const bigItems = Array.from({ length: 400 }, (_, i) => ({ name: "Part " + i, quantity: 1, comment: "x".repeat(120) }));
+  const big = model.serialize(model.normalize(bigItems));
+  await github.saveInventoryFile({ ...target, content: big, keepalive: true });
+  const puts = seen.filter((call) => call.method === "PUT");
+  assert.equal(puts.length, 2);
+  assert.equal(puts[0].keepalive, true);
+  assert.ok(puts[1].size > github.KEEPALIVE_LIMIT);
+  assert.equal(puts[1].keepalive, false);
+});
+
 test("auth and permission errors use plain language", async () => {
   const mock = await startMock();
   const base = {
