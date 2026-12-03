@@ -1,5 +1,12 @@
 [
   {
+    "name": "Trigger clamps",
+    "section": "tools",
+    "quantity": 2,
+    "comment": "1 big 1 small",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Dremel",
     "section": "tools",
     "quantity": 1,
