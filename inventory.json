@@ -1,5 +1,12 @@
 [
   {
+    "name": "NEMA 17 Motor",
+    "section": "parts",
+    "quantity": 3,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Motor",
     "section": "parts",
     "quantity": 1,
