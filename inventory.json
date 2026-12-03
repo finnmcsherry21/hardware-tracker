@@ -929,5 +929,110 @@
     "quantity": 10,
     "comment": "Amazon B072V529YD, 10-pack. Micro servo for RC planes and helicopters",
     "updated": "2026-12-02"
+  },
+  {
+    "name": "12AWG inline blade fuse holder",
+    "section": "parts",
+    "quantity": 4,
+    "comment": "Takes standard blade fuses. 12 V automotive/marine",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "5A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "7.5A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "10A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "15A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "20A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "30A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "40A blade fuse",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "IRLZ44N MOSFET",
+    "section": "parts",
+    "quantity": 12,
+    "comment": "N-channel logic level, 55 V 47 A, TO-220. Low on-resistance, switches fully from a 5 V Arduino pin",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "GT2 timing belt",
+    "section": "parts",
+    "quantity": 8,
+    "comment": "GT2 pulley set. 6 mm wide, mixed lengths",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "GT2 20-tooth pulley",
+    "section": "parts",
+    "quantity": 8,
+    "comment": "GT2 pulley set. For 6 mm belt. Listing says 6 mm bore; check against your motor shaft",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "GT2 belt tensioner spring",
+    "section": "parts",
+    "quantity": 4,
+    "comment": "GT2 pulley set. Torsion spring",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Allen wrench for GT2 pulleys",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "GT2 pulley set. For the pulley set screws",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "MG996R servo",
+    "section": "parts",
+    "quantity": 8,
+    "comment": "55 g metal gear digital servo. Standard size",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "LM2596 buck converter",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Adjustable step-down: 3-40 V in, 1.5-35 V out. Set the output with the trim pot",
+    "updated": "2026-12-02"
   }
 ]
