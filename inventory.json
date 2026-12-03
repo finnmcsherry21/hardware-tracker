@@ -1,5 +1,12 @@
 [
   {
+    "name": "1000 uF Capacitor",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "Allecin, 25V, 10x17mm",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Arduino Nano",
     "section": "parts",
     "quantity": 5,
