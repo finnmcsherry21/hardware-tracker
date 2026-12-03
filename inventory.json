@@ -1,5 +1,12 @@
 [
   {
+    "name": "9V Battery",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "PKCell - 6F22",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Non-electrical tape roll",
     "section": "parts",
     "quantity": 1,
