@@ -1,5 +1,12 @@
 [
   {
+    "name": "Large bearing",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "1.25ish in ID, 2ish in OD, .5 in thickness",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "NFC Tag",
     "section": "parts",
     "quantity": 15,
