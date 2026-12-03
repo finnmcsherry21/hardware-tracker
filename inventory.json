@@ -1,5 +1,12 @@
 [
   {
+    "name": "NFC Tag",
+    "section": "parts",
+    "quantity": 15,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Small magnets",
     "section": "parts",
     "quantity": 6,
