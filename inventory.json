@@ -1,5 +1,12 @@
 [
   {
+    "name": "Dupont Wires",
+    "section": "parts",
+    "quantity": 1000,
+    "comment": "Male-male, male-female, female-female",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Digital Calipers",
     "section": "tools",
     "quantity": 1,
