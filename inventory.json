@@ -1,5 +1,12 @@
 [
   {
+    "name": "Binary Button",
+    "section": "parts",
+    "quantity": 3,
+    "comment": "https://www.adafruit.com/product/1445?srsltid=AY6E961Fw8OTQd6IsHaIEcARkiMVoy_axZMfHAtesafvYqvWwvZsL7Y1",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "USB-A to USB-B Wire",
     "section": "parts",
     "quantity": 1,
