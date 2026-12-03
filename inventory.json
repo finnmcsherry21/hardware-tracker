@@ -1,5 +1,12 @@
 [
   {
+    "name": "3000 mAh, 3.7 V Battery",
+    "section": "parts",
+    "quantity": 4,
+    "comment": "Hiteuoms. 11.1 Wh. Male JST 1.25mm connector.",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "1:5 Lever Wire Connector",
     "section": "parts",
     "quantity": 2,
