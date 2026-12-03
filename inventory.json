@@ -40,5 +40,397 @@
     "quantity": 1,
     "comment": "From Q-Ming",
     "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x4 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x25 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x6 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x8 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x12 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x16 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x20 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x25 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x4 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x4 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x18 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x8 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x12 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x16 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x18 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x4 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x20 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x30 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x6 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x10 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x8 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x10 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x6 (40 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x14 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x18 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x20 socket head screw",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x25 socket head screw",
+    "section": "parts",
+    "quantity": 15,
+    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x30 socket head screw",
+    "section": "parts",
+    "quantity": 35,
+    "comment": "20 from Kwokker kit + 15 from VGBUY kit (black)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x35 socket head screw",
+    "section": "parts",
+    "quantity": 15,
+    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x40 socket head screw",
+    "section": "parts",
+    "quantity": 15,
+    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x45 socket head screw",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x50 socket head screw",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2 hex nut",
+    "section": "parts",
+    "quantity": 140,
+    "comment": "Kwokker kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3 hex nut",
+    "section": "parts",
+    "quantity": 140,
+    "comment": "Kwokker kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4 hex nut",
+    "section": "parts",
+    "quantity": 220,
+    "comment": "140 from Kwokker kit + 80 from VGBUY kit (black)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2 flat washer",
+    "section": "parts",
+    "quantity": 140,
+    "comment": "Kwokker kit. M2 and M4 washers share a compartment (280 total); count split evenly",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3 flat washer",
+    "section": "parts",
+    "quantity": 140,
+    "comment": "Kwokker kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4 flat washer",
+    "section": "parts",
+    "quantity": 220,
+    "comment": "140 from Kwokker kit (shared M2/M4 compartment, split evenly) + about 80 from VGBUY kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2 split lock washer",
+    "section": "parts",
+    "quantity": 150,
+    "comment": "Kwokker kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3 split lock washer",
+    "section": "parts",
+    "quantity": 150,
+    "comment": "Kwokker kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4 split lock washer",
+    "section": "parts",
+    "quantity": 230,
+    "comment": "150 from Kwokker kit + about 80 from VGBUY kit (VGBUY lists 160 lock and flat washers together)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x2x3.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 2 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x4x3.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 4 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x6x3.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 6 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2x8x3.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 8 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2.5x2.5x3.5 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 2.5 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2.5x4x3.5 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 4 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M2.5x6x3.5 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 6 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x4x4.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 4 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x6x4.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 6 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x8x4.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 8 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M3x10x4.2 heat-set insert",
+    "section": "parts",
+    "quantity": 30,
+    "comment": "INCLY kit. 10 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x6x6 heat-set insert",
+    "section": "parts",
+    "quantity": 22,
+    "comment": "INCLY kit. 6 mm long, 6 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x8x6 heat-set insert",
+    "section": "parts",
+    "quantity": 22,
+    "comment": "INCLY kit. 8 mm long, 6 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M4x10x6 heat-set insert",
+    "section": "parts",
+    "quantity": 22,
+    "comment": "INCLY kit. 10 mm long, 6 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M5x6x7 heat-set insert",
+    "section": "parts",
+    "quantity": 12,
+    "comment": "INCLY kit. 6 mm long, 7 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M5x8x7 heat-set insert",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "INCLY kit. 8 mm long, 7 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M6x8x8 heat-set insert",
+    "section": "parts",
+    "quantity": 8,
+    "comment": "INCLY kit. 8 mm long, 8 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "M6x10x8 heat-set insert",
+    "section": "parts",
+    "quantity": 7,
+    "comment": "INCLY kit. 10 mm long, 8 mm OD. Brass, for 3D prints",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Heat-set insert soldering tips",
+    "section": "tools",
+    "quantity": 6,
+    "comment": "INCLY kit. One each for M2, M2.5, M3, M4, M5, M6",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Soldering tip adapter",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "INCLY kit. Holds the insert tips on the soldering iron",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Tweezers",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "INCLY kit. Curved tip",
+    "updated": "2026-12-02"
   }
 ]

@@ -1,5 +1,12 @@
 [
   {
+    "name": "Electrical Tape Roll",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Brand: Scotch, Color: Black",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Dupont Wires",
     "section": "parts",
     "quantity": 1000,
