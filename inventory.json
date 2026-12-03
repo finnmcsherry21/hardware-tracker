@@ -1,5 +1,12 @@
 [
   {
+    "name": "Small DC Motors",
+    "section": "parts",
+    "quantity": 7,
+    "comment": "Unsure of models",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "9V Battery",
     "section": "parts",
     "quantity": 1,
