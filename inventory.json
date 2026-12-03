@@ -1,5 +1,12 @@
 [
   {
+    "name": "Bearings",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "608-series ball bearings rated ABEC-9, 8 mm inner diameter × 22 mm outer diameter × 7 mm width",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "CNC Shield",
     "section": "parts",
     "quantity": 1,
