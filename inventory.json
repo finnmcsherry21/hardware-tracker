@@ -1,5 +1,12 @@
 [
   {
+    "name": "ada65 breadboard",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Arduino prototype shield v.5",
     "section": "parts",
     "quantity": 1,
