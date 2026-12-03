@@ -1,5 +1,12 @@
 [
   {
+    "name": "Metric Hex Bolts",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "M2, M3, and M4",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Dupont Wires",
     "section": "parts",
     "quantity": 1000,
