@@ -1,5 +1,12 @@
 [
   {
+    "name": "DC Barrel Jack to wires",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Microsteppers for CNC shield",
     "section": "parts",
     "quantity": 20,
