@@ -1,5 +1,12 @@
 [
   {
+    "name": "CNC Shield",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Red, Ver 3.00, 12-36 V input",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Arduino Uno R3",
     "section": "parts",
     "quantity": 2,
