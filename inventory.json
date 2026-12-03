@@ -1,5 +1,12 @@
 [
   {
+    "name": "USB-A to USB-B Wire",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Blue",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "USB-A to USB-C Wire",
     "section": "parts",
     "quantity": 1,
