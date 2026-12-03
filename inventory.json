@@ -1,5 +1,12 @@
 [
   {
+    "name": "Dremel",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Bauer",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Wood glue",
     "section": "parts",
     "quantity": 1,
