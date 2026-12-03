@@ -1,5 +1,12 @@
 [
   {
+    "name": "Arduino prototype shield v.5",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Not sure if this is the right description",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Small DC Motors",
     "section": "parts",
     "quantity": 7,
