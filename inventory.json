@@ -1,5 +1,12 @@
 [
   {
+    "name": "Wall outlet to bare leads",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Janky",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "USB-A to Male Tamiya connector",
     "section": "parts",
     "quantity": 1,
