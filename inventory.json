@@ -1,5 +1,12 @@
 [
   {
+    "name": "Multimeter",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "AstroAI AM33D 2000 counts",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Soldering iron",
     "section": "tools",
     "quantity": 1,
