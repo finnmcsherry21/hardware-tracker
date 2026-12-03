@@ -1167,5 +1167,12 @@
     "quantity": 5,
     "comment": "Adjustable step-down: 3-40 V in, 1.5-35 V out. Set the output with the trim pot",
     "updated": "2026-12-02"
+  },
+  {
+    "name": "Micro limit switch (V-153-1C25)",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "SPDT snap action, 3 pin (COM, NO, NC). Lever arm. For endstops",
+    "updated": "2026-12-02"
   }
 ]
