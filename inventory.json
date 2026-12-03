@@ -1,5 +1,12 @@
 [
   {
+    "name": "Motor",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "dayton ac dc 2m033a motor",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Large bearing",
     "section": "parts",
     "quantity": 1,
