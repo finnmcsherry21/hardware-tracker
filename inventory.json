@@ -677,5 +677,257 @@
     "quantity": 1,
     "comment": "INCLY kit. Curved tip",
     "updated": "2026-12-02"
+  },
+  {
+    "name": "Arduino Mega 2560",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Elegoo MEGA controller board",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "LCD1602 module",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit. 16x2 character LCD, pin header attached",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "RC522 RFID module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. 13.56 MHz, SPI",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Mega prototype expansion module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Proto shield for the Mega",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Breadboard power supply module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Plugs into a breadboard, 3.3 V / 5 V rails",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "GY-521 module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. MPU-6050 accelerometer + gyro, I2C",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "SG90 servo",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit. 9 g micro servo",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Stepper motor (28BYJ-48)",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. 5 V geared unipolar; pairs with the ULN2003 driver",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "ULN2003 stepper motor driver module",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "HC-SR501 PIR motion sensor module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Sound sensor module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Microphone with analog and digital out",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Water level detection sensor module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Analog out",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Ultrasonic sensor (HC-SR04)",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Distance sensor",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "DS1307 RTC module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Real-time clock, I2C",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Rotary encoder module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. With push button",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "DHT11 temperature and humidity module",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "IR receiver module",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Joystick module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. 2-axis analog with push button",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "IR remote control",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit. Works with the IR receiver module",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "MAX7219 8x8 LED matrix module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "1-digit 7-segment display",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "4-digit 7-segment display",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Passive buzzer",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Needs a tone signal (PWM)",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "5V relay",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit. Bare relay, not a module",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Fan blade and 3-6V motor",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Membrane switch module",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. 4x4 keypad",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "830 tie-point breadboard",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Elegoo Mega kit. Full size",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Resistor",
+    "section": "parts",
+    "quantity": 120,
+    "comment": "Elegoo Mega kit. Assorted values",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Tactile push button",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Red LED",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Yellow LED",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Blue LED",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "Green LED",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "White LED",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "RGB LED",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "Elegoo Mega kit. 5 mm",
+    "updated": "2026-12-02"
+  },
+  {
+    "name": "MS18 micro servo",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "Amazon B072V529YD, 10-pack. Micro servo for RC planes and helicopters",
+    "updated": "2026-12-02"
   }
 ]
