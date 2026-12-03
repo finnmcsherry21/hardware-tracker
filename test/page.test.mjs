@@ -14,6 +14,7 @@ test("the page is a static site with the editing controls", () => {
     "add-name",
     "add-qty",
     "add-comment",
+    "add-datasheet",
     "add-submit",
     "tabs",
     "search",

@@ -5,7 +5,7 @@ A single-page list of what you have for Arduino and mechatronics projects, in tw
 - **Parts** — things that go into a build: boards, servos, screws, wire.
 - **Tools** — things you build with: soldering iron, multimeter, crimpers.
 
-Each entry has a name, a quantity, and a comment.
+Each entry has a name, a quantity, a comment, and an optional link to its datasheet.
 
 The list is the file `inventory.json` in this repository. That file is the source of truth. This page edits it. An assistant can read the same file from GitHub when putting together a bill of materials, and skip parts you already have.
 
@@ -87,6 +87,7 @@ To update the repo by hand: on GitHub, open `inventory.json`, click the pencil, 
     "section": "parts",
     "quantity": 2,
     "comment": "",
+    "datasheet": "https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf",
     "updated": "2026-12-01"
   },
   {
@@ -94,6 +95,7 @@ To update the repo by hand: on GitHub, open `inventory.json`, click the pencil, 
     "section": "tools",
     "quantity": 1,
     "comment": "Pinecil",
+    "datasheet": "",
     "updated": "2026-12-01"
   }
 ]
@@ -103,6 +105,7 @@ To update the repo by hand: on GitHub, open `inventory.json`, click the pencil, 
 - **section** — `parts` or `tools`. An entry without one counts as `parts`, so older files still load. An entry that says `gear` (an older section) loads as `tools`.
 - **quantity** — how many you have. A whole number, 0 or more.
 - **comment** — any short note. `""` if you have nothing to say.
+- **datasheet** — a link to the datasheet (or the best spec page) for the part, starting with `https://`. `""` when there isn't one, like for screws and hand tools.
 - **updated** — the date the page last changed that part, `YYYY-MM-DD`. The page fills this in. You don't edit it.
 
 An assistant can read the raw file here (this address updates as soon as a commit lands):
@@ -120,6 +123,7 @@ If the repository is public, anyone can read the file. They cannot change it wit
 - The search box filters the current section by name and comment as you type. If nothing matches but something in another section does, the page says where.
 - To move an item to another section, use the menu next to **Delete**.
 - **+** and **−** change the quantity. You can also type a number.
+- Each item has a **Datasheet link** line under the comment. Paste a link there to save it; **Open ↗** opens it in a new tab.
 - Edit the name or the comment in place. Click away, or press Enter, to finish. Escape puts the field back.
 - **Delete**, then **Confirm**, removes an item. Click somewhere else, or press Escape, to cancel.
 - With a token saved, edits are written to `inventory.json` about a second after you stop making changes. The status line says **Saved to GitHub** when the commit lands.

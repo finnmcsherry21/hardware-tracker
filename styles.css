@@ -316,7 +316,8 @@ button.primary:hover { background: var(--accent-dark); }
   grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
     "name stepper"
-    "comment remove";
+    "comment remove"
+    "datasheet datasheet";
   gap: 0.15rem 0.75rem;
   align-items: center;
   background: var(--card);
@@ -411,6 +412,33 @@ input[type="number"] {
   -moz-appearance: textfield;
   appearance: textfield;
 }
+
+.datasheet {
+  grid-area: datasheet;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.item .datasheet-input {
+  flex: 1;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.datasheet-open {
+  flex: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 0.3rem 0.35rem;
+  border-radius: 6px;
+}
+
+.datasheet-open:hover { background: #f6f1ea; }
+
+.datasheet-field { grid-column: 1 / 4; grid-row: 2; }
 
 .actions {
   grid-area: remove;
@@ -569,7 +597,7 @@ details summary {
 
 @media (max-width: 720px) {
   .add-form { grid-template-columns: 6.5rem minmax(0, 1fr); }
-  .name-field, .comment-field { grid-column: 1 / -1; }
+  .name-field, .comment-field, .datasheet-field { grid-column: 1 / -1; grid-row: auto; }
   .submit-field { align-self: end; }
   .submit-field > span { display: none; }
   .submit-field button { width: 100%; }
@@ -583,6 +611,7 @@ details summary {
     grid-template-areas:
       "name name"
       "comment comment"
+      "datasheet datasheet"
       "stepper remove";
   }
   .stepper { justify-self: start; }

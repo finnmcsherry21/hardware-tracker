@@ -61,8 +61,24 @@ test("normalize rejects a bad file and keeps a hand-written part", () => {
   assert.throws(() => model.parseInventory("{"), /valid JSON/);
   assert.throws(() => model.normalize([{ name: "Bolt", quantity: -2, comment: "" }]), /whole number/);
   const parsed = model.normalize([{ name: "  M3 nut ", quantity: "8", comment: " spare " }]);
-  assert.deepEqual(parsed, [{ name: "M3 nut", section: "parts", quantity: 8, comment: "spare", updated: "" }]);
+  assert.deepEqual(parsed, [{ name: "M3 nut", section: "parts", quantity: 8, comment: "spare", datasheet: "", updated: "" }]);
   assert.equal(model.serialize(parsed).includes("updated"), false);
+});
+
+test("datasheet links are optional and must be http(s)", () => {
+  assert.equal(model.cleanDatasheet(undefined), "");
+  assert.equal(model.cleanDatasheet("  "), "");
+  assert.equal(model.cleanDatasheet(" https://www.ti.com/lit/ds/symlink/lm2596.pdf "), "https://www.ti.com/lit/ds/symlink/lm2596.pdf");
+  assert.equal(model.cleanDatasheet("http://example.com/a.pdf"), "http://example.com/a.pdf");
+  assert.equal(model.cleanDatasheet("javascript:alert(1)"), null);
+  assert.equal(model.cleanDatasheet("ti.com/lm2596.pdf"), null);
+  assert.equal(model.cleanDatasheet("https://a b.com"), null);
+  assert.equal(model.cleanDatasheet(5), null);
+  assert.throws(() => model.normalize([{ name: "x", quantity: 1, datasheet: "nope" }]), /datasheet/);
+  const [row] = model.normalize([{ name: "LM2596", quantity: 1, datasheet: "https://www.ti.com/x.pdf" }]);
+  assert.equal(row.datasheet, "https://www.ti.com/x.pdf");
+  assert.match(model.serialize([row]), /"datasheet": "https:\/\/www\.ti\.com\/x\.pdf"/);
+  assert.match(model.serialize([{ name: "Nut", quantity: 1, comment: "" }]), /"datasheet": ""/);
 });
 
 test("dates", () => {

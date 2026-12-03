@@ -22,6 +22,7 @@
       section: "parts",
       quantity: 2,
       comment: "Example item - delete me",
+      datasheet: "",
       updated: "2026-12-01",
     },
     {
@@ -29,6 +30,7 @@
       section: "parts",
       quantity: 4,
       comment: "Example item - delete me",
+      datasheet: "",
       updated: "2026-12-01",
     },
     {
@@ -36,6 +38,7 @@
       section: "parts",
       quantity: 25,
       comment: "Example item - delete me",
+      datasheet: "",
       updated: "2026-12-01",
     },
     {
@@ -43,6 +46,7 @@
       section: "tools",
       quantity: 1,
       comment: "Example item - delete me",
+      datasheet: "",
       updated: "2026-12-01",
     },
     {
@@ -50,6 +54,7 @@
       section: "tools",
       quantity: 2,
       comment: "Example item - delete me",
+      datasheet: "",
       updated: "2026-12-01",
     },
   ];
@@ -88,6 +93,16 @@
   function cleanComment(value) {
     if (typeof value !== "string") return "";
     return value.trim();
+  }
+
+  // A datasheet is an optional http(s) link. Returns "" for none, null when it isn't a usable link.
+  function cleanDatasheet(value) {
+    if (value == null) return "";
+    if (typeof value !== "string") return null;
+    var url = value.trim();
+    if (!url) return "";
+    if (url.length > 500 || /\s/.test(url) || !/^https?:\/\/[^/]+\.[^/]+/i.test(url)) return null;
+    return url;
   }
 
   function parseQuantity(value) {
@@ -149,6 +164,10 @@
       if (comment.length > 400) {
         throw new Error(where + ' ("' + name + '") has a comment longer than 400 characters.');
       }
+      var datasheet = cleanDatasheet(row.datasheet);
+      if (datasheet === null) {
+        throw new Error(where + ' ("' + name + '") has a datasheet that should be a link starting with https://');
+      }
       var section = parseSection(row.section);
       if (section === null) {
         throw new Error(where + ' ("' + name + '") has a section that should be parts or tools.');
@@ -160,7 +179,7 @@
         }
         updated = row.updated;
       }
-      return { name: name, section: section, quantity: quantity, comment: comment, updated: updated };
+      return { name: name, section: section, quantity: quantity, comment: comment, datasheet: datasheet, updated: updated };
     });
   }
 
@@ -181,6 +200,7 @@
         section: parseSection(item.section) || DEFAULT_SECTION,
         quantity: item.quantity,
         comment: item.comment || "",
+        datasheet: cleanDatasheet(item.datasheet) || "",
       };
       if (isIsoDate(item.updated)) out.updated = item.updated;
       return out;
@@ -213,6 +233,7 @@
     SEED: SEED,
     cleanName: cleanName,
     cleanComment: cleanComment,
+    cleanDatasheet: cleanDatasheet,
     parseQuantity: parseQuantity,
     isIsoDate: isIsoDate,
     today: today,

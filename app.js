@@ -54,6 +54,7 @@
   var addName = document.getElementById("add-name");
   var addQty = document.getElementById("add-qty");
   var addComment = document.getElementById("add-comment");
+  var addDatasheet = document.getElementById("add-datasheet");
   var exportButton = document.getElementById("export");
   var importButton = document.getElementById("import-button");
   var importInput = document.getElementById("import-file");
@@ -357,6 +358,32 @@
     actions.className = "actions";
     actions.append(move, remove);
 
+    var sheet = document.createElement("div");
+    sheet.className = "datasheet";
+    var sheetInput = document.createElement("input");
+    sheetInput.className = "datasheet-input";
+    sheetInput.type = "url";
+    sheetInput.inputMode = "url";
+    sheetInput.maxLength = 500;
+    sheetInput.placeholder = "Datasheet link";
+    sheetInput.autocomplete = "off";
+    sheetInput.spellcheck = false;
+    sheetInput.enterKeyHint = "done";
+    sheetInput.value = item.datasheet || "";
+    var sheetLink = document.createElement("a");
+    sheetLink.className = "datasheet-open";
+    sheetLink.target = "_blank";
+    sheetLink.rel = "noopener noreferrer";
+    sheetLink.textContent = "Open ↗";
+    sheet.append(sheetInput, sheetLink);
+
+    function syncSheetLink() {
+      sheetLink.hidden = !item.datasheet;
+      if (item.datasheet) sheetLink.href = item.datasheet;
+      else sheetLink.removeAttribute("href");
+    }
+    syncSheetLink();
+
     function syncLabels() {
       commentInput.setAttribute("aria-label", "Comment for " + item.name);
       qtyInput.setAttribute("aria-label", "Quantity of " + item.name);
@@ -364,6 +391,8 @@
       plus.setAttribute("aria-label", "Increase quantity of " + item.name);
       remove.setAttribute("aria-label", "Delete " + item.name);
       move.setAttribute("aria-label", "Section for " + item.name);
+      sheetInput.setAttribute("aria-label", "Datasheet link for " + item.name);
+      sheetLink.setAttribute("aria-label", "Open the datasheet for " + item.name);
     }
     syncLabels();
 
@@ -487,6 +516,31 @@
       scheduleSave();
     });
 
+    sheetInput.addEventListener("change", function () {
+      var next = model.cleanDatasheet(sheetInput.value);
+      if (next === null) {
+        sheetInput.value = item.datasheet || "";
+        setMode("error", "A datasheet link should start with https://");
+        return;
+      }
+      sheetInput.value = next;
+      if (next === (item.datasheet || "")) return;
+      item.datasheet = next;
+      item.updated = model.today();
+      syncSheetLink();
+      scheduleSave();
+    });
+
+    sheetInput.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        sheetInput.blur();
+      } else if (event.key === "Escape") {
+        sheetInput.value = item.datasheet || "";
+        sheetInput.blur();
+      }
+    });
+
     move.addEventListener("change", function () {
       var next = model.parseSection(move.value);
       if (!next || next === item.section) return;
@@ -497,7 +551,7 @@
       applyFilter();
     });
 
-    li.append(nameInput, stepper, commentInput, actions);
+    li.append(nameInput, stepper, commentInput, actions, sheet);
     return li;
   }
 
@@ -843,15 +897,23 @@
       addQty.reportValidity();
       return;
     }
+    var datasheet = model.cleanDatasheet(addDatasheet.value);
+    if (datasheet === null) {
+      addDatasheet.setCustomValidity("Use a full link starting with https://, or leave it empty.");
+      addDatasheet.reportValidity();
+      return;
+    }
     items.unshift({
       name: name,
       section: activeSection,
       quantity: quantity,
       comment: model.cleanComment(addComment.value),
+      datasheet: datasheet,
       updated: model.today(),
     });
     addName.value = "";
     addComment.value = "";
+    addDatasheet.value = "";
     addQty.value = "1";
     searchEl.value = "";
     setNotice("");
@@ -865,6 +927,9 @@
   });
   addQty.addEventListener("input", function () {
     addQty.setCustomValidity("");
+  });
+  addDatasheet.addEventListener("input", function () {
+    addDatasheet.setCustomValidity("");
   });
 
   tabsEl.addEventListener("click", function (event) {

@@ -3,7 +3,8 @@
     "name": "Encoders",
     "section": "parts",
     "quantity": 4,
-    "comment": "WWZMDiB 4Pcs AS5600 Magnetic Encoder 3.3V 12bit high Precision Magnetic Induction Angle Measurement Sensor Module",
+    "comment": "WWZMDiB 4Pcs AS5600 Magnetic Encoder 3.3V 12bit high Precision Magnetic Induction Angle Measurement Sensor Module. 4096 positions per turn. Needs a diametrically magnetized magnet 0.5-3 mm above the chip. I2C address is fixed at 0x36, so more than one on a bus needs an I2C multiplexer (or use the analog/PWM output).",
+    "datasheet": "https://files.seeedstudio.com/wiki/Grove-12-bit-Magnetic-Rotary-Position-Sensor-AS5600/res/Magnetic%20Rotary%20Position%20Sensor%20AS5600%20Datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
@@ -11,6 +12,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -18,13 +20,15 @@
     "section": "tools",
     "quantity": 2,
     "comment": "1 big 1 small",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Dremel",
     "section": "tools",
     "quantity": 1,
-    "comment": "Bauer",
+    "comment": "Bauer. Rotary tool for cutting, sanding and cleaning up 3D prints and enclosure openings. Wear eye protection.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -32,6 +36,7 @@
     "section": "parts",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -39,6 +44,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -46,6 +52,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "Workpro",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -53,13 +60,15 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Metric/Imperial Alley keys",
     "section": "tools",
     "quantity": 1,
-    "comment": "",
+    "comment": "Socket head sizes: M2 = 1.5 mm, M3 = 2.5 mm, M4 = 3 mm. GT2 pulley grub screws are usually 1.5 mm.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -67,6 +76,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "Jorest",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -74,6 +84,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "Zircon",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -81,6 +92,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "6.5 in Pacific Arc",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -88,6 +100,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -95,6 +108,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "Dewalt",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -102,6 +116,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -109,6 +124,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -116,6 +132,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -123,6 +140,7 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -130,48 +148,55 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Metric/Imperial Bolt sizer",
     "section": "tools",
     "quantity": 1,
-    "comment": "",
+    "comment": "For identifying loose screws and nuts before adding them here.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "NEMA 17 Motor",
     "section": "parts",
     "quantity": 3,
-    "comment": "",
+    "comment": "Bipolar stepper, 1.8° per step (200 steps/rev), 5 mm shaft, M3 mounting holes on 31 mm centers. Model and current rating unknown: read the label and set the A4988 current to match. 4 wires = 2 coils; find the pairs with the multimeter's continuity beep.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Motor",
     "section": "parts",
     "quantity": 1,
-    "comment": "dayton ac dc 2m033a motor",
+    "comment": "dayton ac dc 2m033a motor. Universal AC/DC motor: check the nameplate for voltage and rpm before wiring. If it's mains rated, keep it off the breadboard, fuse it, and switch it with the relay rather than a MOSFET.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Large bearing",
     "section": "parts",
     "quantity": 1,
-    "comment": "1.25ish in ID, 2ish in OD, .5 in thickness",
+    "comment": "1.25ish in ID, 2ish in OD, .5 in thickness. Measure with the calipers before designing around it.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "NFC Tag",
     "section": "parts",
     "quantity": 15,
-    "comment": "",
+    "comment": "Type unknown (check the packaging for NTAG213/215 or MIFARE). 13.56 MHz, so the RC522 can read their IDs. A phone with NFC can identify the type and write them.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Small magnets",
     "section": "parts",
     "quantity": 6,
-    "comment": "",
+    "comment": "Size unknown. Probably axially magnetized, which won't work with the AS5600 encoder (it needs a diametric magnet). Fine for latches and reed or Hall sensors.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -179,90 +204,103 @@
     "section": "tools",
     "quantity": 1,
     "comment": "",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Fan",
     "section": "parts",
     "quantity": 1,
-    "comment": "Nidec D06K-24TU",
+    "comment": "Nidec D06K-24TU. The 24 in the model suggests a 24 V DC fan; check the label. Switch it with an IRLZ44N plus a flyback diode. It will run slower on 12 V.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Wall outlet to bare leads",
     "section": "parts",
     "quantity": 1,
-    "comment": "Janky",
+    "comment": "Janky. Mains AC: dangerous. Only use with a fuse, insulated terminals and an enclosure; never on a breadboard or with the Arduino directly.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "USB-A to Male Tamiya connector",
     "section": "parts",
     "quantity": 1,
-    "comment": "",
+    "comment": "Probably a USB charger lead for the 9.6 V Tamiya pack. Check before using it to charge or power anything else.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "ESP32 DEVKIT V1 TYPE-C",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Type C. 2.4Ghz dual mode wifi and bluetooth",
+    "comment": "Elegoo Type C. 2.4Ghz dual mode wifi and bluetooth. ESP32-WROOM-32, 3.3 V logic: pins are NOT 5 V tolerant (divide down HC-SR04 echo etc.). GPIO 34-39 are input only. ADC2 pins stop working while Wi-Fi is on, so use ADC1 (GPIO 32-39) for analog.",
+    "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "5A, 9-12.6V Battery",
     "section": "parts",
     "quantity": 1,
-    "comment": "Rechargable Lithium ion. 5200 mAh, 58 Wh. KBT12-52A-01. DC5521 Connector and bare leads",
+    "comment": "Rechargable Lithium ion. 5200 mAh, 58 Wh. KBT12-52A-01. DC5521 Connector and bare leads. 3-cell pack (12.6 V full, ~9 V empty). Can run the CNC shield and NEMA 17s (with less torque as it drains) and feed an LM2596 for 5 V. Fuse the leads.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1500 mAh, 9.6V Battery",
     "section": "parts",
     "quantity": 1,
-    "comment": "Geilienergy. Female Tamiya connector",
+    "comment": "Geilienergy. Female Tamiya connector. Probably an RC-car NiMH pack. 9.6 V nominal, about 11 V fresh. Good for motor projects through an LM2596 or a motor driver.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "DC Barrel Jack to wires",
     "section": "parts",
     "quantity": 1,
-    "comment": "",
+    "comment": "Probably 5.5 x 2.1 mm, which would match the DC5521 battery plug; check before relying on it. Center pin is usually +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Microsteppers for CNC shield",
     "section": "parts",
     "quantity": 20,
-    "comment": "",
+    "comment": "Probably the 2.54 mm jumper caps that go under each driver on the CNC shield to set microstepping (MS1-MS3). On an A4988, all three in = 1/16 step, none = full step.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "ada65 breadboard",
     "section": "parts",
     "quantity": 2,
-    "comment": "",
+    "comment": "Adafruit Tiny Premium Breadboard. Small, no power rails. Good for a single sensor or a Nano sub-circuit.",
+    "datasheet": "https://www.adafruit.com/product/65",
     "updated": "2026-12-02"
   },
   {
     "name": "Arduino prototype shield v.5",
     "section": "parts",
     "quantity": 1,
-    "comment": "Not sure if this is the right description",
+    "comment": "Not sure if this is the right description. Uno-size proto shield, usually with a solder area, reset button and room for a mini breadboard. Good for turning a breadboard circuit into a stacked, permanent one.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Small DC Motors",
     "section": "parts",
     "quantity": 7,
-    "comment": "Unsure of models",
+    "comment": "Unsure of models. Probably 3-6 V brushed hobby motors. Drive them through a motor driver (TB6612/L298N for both directions) or an IRLZ44N plus a flyback diode for one direction, never straight from a pin.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "9V Battery",
     "section": "parts",
     "quantity": 1,
-    "comment": "PKCell - 6F22",
+    "comment": "PKCell - 6F22. Carbon-zinc, low capacity. OK for a small sensor demo, drains fast with motors or an Arduino running all day.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -270,111 +308,127 @@
     "section": "parts",
     "quantity": 1,
     "comment": "blue",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Binary Button",
     "section": "parts",
     "quantity": 3,
-    "comment": "https://www.adafruit.com/product/1445?srsltid=AY6E961Fw8OTQd6IsHaIEcARkiMVoy_axZMfHAtesafvYqvWwvZsL7Y1",
+    "comment": "Adafruit 1445: 16 mm panel-mount momentary pushbutton, red. Needs a 16 mm hole. Wire one side to GND and the other to a pin with INPUT_PULLUP.",
+    "datasheet": "https://www.adafruit.com/product/1445",
     "updated": "2026-12-02"
   },
   {
     "name": "USB-A to USB-B Wire",
     "section": "parts",
     "quantity": 1,
-    "comment": "Blue",
+    "comment": "Blue. Programs and powers the Uno and Mega.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "USB-A to USB-C Wire",
     "section": "parts",
     "quantity": 1,
-    "comment": "Blue",
+    "comment": "Blue. Programs and powers the ESP32.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Bearings",
     "section": "parts",
     "quantity": 5,
-    "comment": "608-series ball bearings rated ABEC-9, 8 mm inner diameter × 22 mm outer diameter × 7 mm width",
+    "comment": "608-series ball bearings rated ABEC-9, 8 mm inner diameter × 22 mm outer diameter × 7 mm width. Skateboard size. Good for printed idlers, turntables and spool holders on an M8 bolt or 8 mm rod.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "CNC Shield",
     "section": "parts",
     "quantity": 1,
-    "comment": "Red, Ver 3.00, 12-36 V input",
+    "comment": "Red, Ver 3.00, 12-36 V input. Arduino Uno shield for up to 4 stepper drivers (X, Y, Z, A) running GRBL. Jumpers under each driver set microstepping. Endstop pins for X/Y/Z, plus spindle and coolant pins. Put the 1000 uF capacitor across the motor supply.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Arduino Uno R3",
     "section": "parts",
     "quantity": 3,
-    "comment": "Black",
+    "comment": "Black. ATmega328P, 5 V logic, 16 MHz, 32 KB flash, 2 KB RAM. PWM on D3/5/6/9/10/11, I2C on A4/A5, SPI on D10-13. Pins give ~20 mA each, so never drive motors or relays straight from a pin. Base for the CNC shield (GRBL).",
+    "datasheet": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "1000 uF Capacitor",
     "section": "parts",
     "quantity": 10,
-    "comment": "Allecin, 25V, 10x17mm",
+    "comment": "Allecin, 25V, 10x17mm. Electrolytic and polarized: the stripe marks the negative leg. Put one across the stepper/servo supply to absorb spikes. Only for supplies up to about 20 V given the 25 V rating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Arduino Nano",
     "section": "parts",
     "quantity": 5,
-    "comment": "",
+    "comment": "ATmega328P, same as the Uno in a breadboard-friendly size, 5 V logic. I2C on A4/A5. A6/A7 are analog-input only. Clones often use a CH340 USB chip: install its driver if no port shows up.",
+    "datasheet": "https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Stepper Motor Driver",
     "section": "parts",
     "quantity": 5,
-    "comment": "HiLetgo A4988",
+    "comment": "HiLetgo A4988. Bipolar stepper driver, 8-35 V motor supply, about 1 A per coil without cooling (2 A with heatsink and airflow). Set current with the trim pot: I = Vref / (8 × Rsense); with R100 sense resistors that's I = Vref × 1.25. Microstep up to 1/16. Never unplug the motor while powered.",
+    "datasheet": "https://www.allegromicro.com/-/media/files/datasheets/a4988-datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "3000 mAh, 3.7 V Battery",
     "section": "parts",
     "quantity": 4,
-    "comment": "Hiteuoms. 11.1 Wh. Male JST 1.25mm connector.",
+    "comment": "Hiteuoms. 11.1 Wh. Male JST 1.25mm connector. Single-cell lithium: 4.2 V full, keep above ~3.0 V. Charge only with a 1-cell lithium charger (e.g. TP4056). The tiny JST 1.25 plug is good for about 1 A. Good for ESP32 projects.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1:5 Lever Wire Connector",
     "section": "parts",
     "quantity": 2,
-    "comment": "Brand: xalxmaw",
+    "comment": "Brand: xalxmaw. Lever splice connector (Wago 221 style). Good for joining power wires in 12 V or mains projects; not for breadboard signals.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1:3 Lever Wire Connector",
     "section": "parts",
     "quantity": 1,
-    "comment": "Brand: xalxmaw",
+    "comment": "Brand: xalxmaw. Lever splice connector (Wago 221 style). Good for joining power wires in 12 V or mains projects; not for breadboard signals.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1:4 Lever Wire Connector",
     "section": "parts",
     "quantity": 2,
-    "comment": "Brand: xalxmaw",
+    "comment": "Brand: xalxmaw. Lever splice connector (Wago 221 style). Good for joining power wires in 12 V or mains projects; not for breadboard signals.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1:2 Lever Wire Connector",
     "section": "parts",
     "quantity": 6,
-    "comment": "Brand: xalxmaw",
+    "comment": "Brand: xalxmaw. Lever splice connector (Wago 221 style). Good for joining power wires in 12 V or mains projects; not for breadboard signals.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "1:1 Lever Wire Connector",
     "section": "parts",
     "quantity": 17,
-    "comment": "Brand: xalxmaw",
+    "comment": "Brand: xalxmaw. Lever splice connector (Wago 221 style). Good for joining power wires in 12 V or mains projects; not for breadboard signals.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
@@ -382,797 +436,911 @@
     "section": "parts",
     "quantity": 1,
     "comment": "Brand: Scotch, Color: Black",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Dupont Wires",
     "section": "parts",
     "quantity": 1000,
-    "comment": "Male-male, male-female, female-female",
+    "comment": "Male-male, male-female, female-female. 2.54 mm pitch jumpers for breadboards and module headers. Fine for signals; too thin for motor or battery current.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Digital Calipers",
     "section": "tools",
     "quantity": 1,
-    "comment": "",
+    "comment": "For measuring shafts, holes and parts before designing prints around them.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Wire Cutter/Stripper",
     "section": "tools",
     "quantity": 1,
-    "comment": "WGGE",
+    "comment": "WGGE.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Multimeter",
     "section": "tools",
     "quantity": 1,
-    "comment": "AstroAI AM33D 2000 counts",
+    "comment": "AstroAI AM33D 2000 counts. Use continuity to find stepper coil pairs and check wiring; diode mode to test LEDs and 7-segment pins; DC volts to set the LM2596 and A4988 Vref.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Soldering iron",
     "section": "tools",
     "quantity": 1,
-    "comment": "From Q-Ming",
+    "comment": "From Q-Ming. Also drives the heat-set insert tips with the INCLY adapter. Still needed: solder, flux and a brass tip cleaner.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x4 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x25 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x25 (40 total); count split evenly. 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x6 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x8 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x12 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x16 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x20 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x25 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x4 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M2x4 (40 total); count split evenly. 1.5 mm hex key. Head 3.8 mm wide. Clearance hole 2.4 mm; tap drill 1.6 mm. In 3D prints use a M2 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x4 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x18 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x18 (40 total); count split evenly. 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x8 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert. Also the usual size for NEMA 17 mounting.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x12 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x16 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x18 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x4 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M3x4 (40 total); count split evenly. 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x20 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x30 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 2.5 mm hex key. Head 5.5 mm wide. Clearance hole 3.4 mm; tap drill 2.5 mm. In 3D prints use a M3 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x6 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x10 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x10 (40 total); count split evenly. 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x8 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x10 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x6 (40 total); count split evenly",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). Shares a compartment with M4x6 (40 total); count split evenly. 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x14 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x18 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x20 socket head screw",
     "section": "parts",
     "quantity": 20,
-    "comment": "Kwokker kit (DIN912, 12.9 alloy steel)",
+    "comment": "Kwokker kit (DIN912, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x25 socket head screw",
     "section": "parts",
     "quantity": 15,
-    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "comment": "VGBUY kit (black, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x30 socket head screw",
     "section": "parts",
     "quantity": 35,
-    "comment": "20 from Kwokker kit + 15 from VGBUY kit (black)",
+    "comment": "20 from Kwokker kit + 15 from VGBUY kit (black). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x35 socket head screw",
     "section": "parts",
     "quantity": 15,
-    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "comment": "VGBUY kit (black, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x40 socket head screw",
     "section": "parts",
     "quantity": 15,
-    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "comment": "VGBUY kit (black, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x45 socket head screw",
     "section": "parts",
     "quantity": 10,
-    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "comment": "VGBUY kit (black, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x50 socket head screw",
     "section": "parts",
     "quantity": 10,
-    "comment": "VGBUY kit (black, 12.9 alloy steel)",
+    "comment": "VGBUY kit (black, 12.9 alloy steel). 3 mm hex key. Head 7 mm wide. Clearance hole 4.5 mm; tap drill 3.3 mm. In 3D prints use a M4 heat-set insert.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2 hex nut",
     "section": "parts",
     "quantity": 140,
-    "comment": "Kwokker kit",
+    "comment": "Kwokker kit. 4 mm across flats, 1.6 mm thick. For a printed nut trap, make the hex about 0.2-0.3 mm larger.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3 hex nut",
     "section": "parts",
     "quantity": 140,
-    "comment": "Kwokker kit",
+    "comment": "Kwokker kit. 5.5 mm across flats, 2.4 mm thick. For a printed nut trap, make the hex about 0.2-0.3 mm larger.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4 hex nut",
     "section": "parts",
     "quantity": 220,
-    "comment": "140 from Kwokker kit + 80 from VGBUY kit (black)",
+    "comment": "140 from Kwokker kit + 80 from VGBUY kit (black). 7 mm across flats, 3.2 mm thick. For a printed nut trap, make the hex about 0.2-0.3 mm larger.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2 flat washer",
     "section": "parts",
     "quantity": 140,
-    "comment": "Kwokker kit. M2 and M4 washers share a compartment (280 total); count split evenly",
+    "comment": "Kwokker kit. M2 and M4 washers share a compartment (280 total); count split evenly. About 5 mm OD. Spreads the load under screw heads on 3D prints and wood.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3 flat washer",
     "section": "parts",
     "quantity": 140,
-    "comment": "Kwokker kit",
+    "comment": "Kwokker kit. About 7 mm OD. Spreads the load under screw heads on 3D prints and wood.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4 flat washer",
     "section": "parts",
     "quantity": 220,
-    "comment": "140 from Kwokker kit (shared M2/M4 compartment, split evenly) + about 80 from VGBUY kit",
+    "comment": "140 from Kwokker kit (shared M2/M4 compartment, split evenly) + about 80 from VGBUY kit. About 9 mm OD. Spreads the load under screw heads on 3D prints and wood.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2 split lock washer",
     "section": "parts",
     "quantity": 150,
-    "comment": "Kwokker kit",
+    "comment": "Kwokker kit. Use on metal-to-metal joints that vibrate (motors, frames). On plastic they just dig in; use a flat washer instead.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3 split lock washer",
     "section": "parts",
     "quantity": 150,
-    "comment": "Kwokker kit",
+    "comment": "Kwokker kit. Use on metal-to-metal joints that vibrate (motors, frames). On plastic they just dig in; use a flat washer instead.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4 split lock washer",
     "section": "parts",
     "quantity": 230,
-    "comment": "150 from Kwokker kit + about 80 from VGBUY kit (VGBUY lists 160 lock and flat washers together)",
+    "comment": "150 from Kwokker kit + about 80 from VGBUY kit (VGBUY lists 160 lock and flat washers together). Use on metal-to-metal joints that vibrate (motors, frames). On plastic they just dig in; use a flat washer instead.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x2x3.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 2 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 2 mm long, 3.2 mm OD. Brass, for 3D prints. Model the hole about 3.0 mm wide and at least 3 mm deep; press in with the M2 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x4x3.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 4 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 4 mm long, 3.2 mm OD. Brass, for 3D prints. Model the hole about 3.0 mm wide and at least 5 mm deep; press in with the M2 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x6x3.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 6 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 6 mm long, 3.2 mm OD. Brass, for 3D prints. Model the hole about 3.0 mm wide and at least 7 mm deep; press in with the M2 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2x8x3.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 8 mm long, 3.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 8 mm long, 3.2 mm OD. Brass, for 3D prints. Model the hole about 3.0 mm wide and at least 9 mm deep; press in with the M2 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2.5x2.5x3.5 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 2.5 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 2.5 mm long, 3.5 mm OD. Brass, for 3D prints. Model the hole about 3.3 mm wide and at least 3.5 mm deep; press in with the M2.5 tip and let it sink under its own weight. No M2.5 screws on hand yet (Raspberry Pi size).",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2.5x4x3.5 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 4 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 4 mm long, 3.5 mm OD. Brass, for 3D prints. Model the hole about 3.3 mm wide and at least 5 mm deep; press in with the M2.5 tip and let it sink under its own weight. No M2.5 screws on hand yet (Raspberry Pi size).",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M2.5x6x3.5 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 6 mm long, 3.5 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 6 mm long, 3.5 mm OD. Brass, for 3D prints. Model the hole about 3.3 mm wide and at least 7 mm deep; press in with the M2.5 tip and let it sink under its own weight. No M2.5 screws on hand yet (Raspberry Pi size).",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x4x4.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 4 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 4 mm long, 4.2 mm OD. Brass, for 3D prints. Model the hole about 4.0 mm wide and at least 5 mm deep; press in with the M3 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x6x4.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 6 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 6 mm long, 4.2 mm OD. Brass, for 3D prints. Model the hole about 4.0 mm wide and at least 7 mm deep; press in with the M3 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x8x4.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 8 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 8 mm long, 4.2 mm OD. Brass, for 3D prints. Model the hole about 4.0 mm wide and at least 9 mm deep; press in with the M3 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M3x10x4.2 heat-set insert",
     "section": "parts",
     "quantity": 30,
-    "comment": "INCLY kit. 10 mm long, 4.2 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 10 mm long, 4.2 mm OD. Brass, for 3D prints. Model the hole about 4.0 mm wide and at least 11 mm deep; press in with the M3 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x6x6 heat-set insert",
     "section": "parts",
     "quantity": 22,
-    "comment": "INCLY kit. 6 mm long, 6 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 6 mm long, 6 mm OD. Brass, for 3D prints. Model the hole about 5.8 mm wide and at least 7 mm deep; press in with the M4 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x8x6 heat-set insert",
     "section": "parts",
     "quantity": 22,
-    "comment": "INCLY kit. 8 mm long, 6 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 8 mm long, 6 mm OD. Brass, for 3D prints. Model the hole about 5.8 mm wide and at least 9 mm deep; press in with the M4 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M4x10x6 heat-set insert",
     "section": "parts",
     "quantity": 22,
-    "comment": "INCLY kit. 10 mm long, 6 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 10 mm long, 6 mm OD. Brass, for 3D prints. Model the hole about 5.8 mm wide and at least 11 mm deep; press in with the M4 tip and let it sink under its own weight.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M5x6x7 heat-set insert",
     "section": "parts",
     "quantity": 12,
-    "comment": "INCLY kit. 6 mm long, 7 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 6 mm long, 7 mm OD. Brass, for 3D prints. Model the hole about 6.8 mm wide and at least 7 mm deep; press in with the M5 tip and let it sink under its own weight. No M5 screws on hand yet.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M5x8x7 heat-set insert",
     "section": "parts",
     "quantity": 10,
-    "comment": "INCLY kit. 8 mm long, 7 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 8 mm long, 7 mm OD. Brass, for 3D prints. Model the hole about 6.8 mm wide and at least 9 mm deep; press in with the M5 tip and let it sink under its own weight. No M5 screws on hand yet.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M6x8x8 heat-set insert",
     "section": "parts",
     "quantity": 8,
-    "comment": "INCLY kit. 8 mm long, 8 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 8 mm long, 8 mm OD. Brass, for 3D prints. Model the hole about 7.8 mm wide and at least 9 mm deep; press in with the M6 tip and let it sink under its own weight. No M6 screws on hand yet.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "M6x10x8 heat-set insert",
     "section": "parts",
     "quantity": 7,
-    "comment": "INCLY kit. 10 mm long, 8 mm OD. Brass, for 3D prints",
+    "comment": "INCLY kit. 10 mm long, 8 mm OD. Brass, for 3D prints. Model the hole about 7.8 mm wide and at least 11 mm deep; press in with the M6 tip and let it sink under its own weight. No M6 screws on hand yet.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Heat-set insert soldering tips",
     "section": "tools",
     "quantity": 6,
-    "comment": "INCLY kit. One each for M2, M2.5, M3, M4, M5, M6",
+    "comment": "INCLY kit. One each for M2, M2.5, M3, M4, M5, M6. Fit on the Q-Ming iron with the adapter. Around 220-250 °C for PLA/PETG; go slower rather than hotter.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Soldering tip adapter",
     "section": "tools",
     "quantity": 1,
-    "comment": "INCLY kit. Holds the insert tips on the soldering iron",
+    "comment": "INCLY kit. Holds the insert tips on the soldering iron.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Tweezers",
     "section": "tools",
     "quantity": 1,
-    "comment": "INCLY kit. Curved tip",
+    "comment": "INCLY kit. Curved tip. For placing inserts and holding small parts while soldering.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Arduino Mega 2560",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Elegoo MEGA controller board",
+    "comment": "Elegoo Mega kit. ATmega2560, 5 V logic. 54 digital pins (15 PWM), 16 analog, 4 hardware serial ports, 8 KB RAM. I2C on D20/D21 (not A4/A5), SPI on D50-53. Pick it when a project runs out of pins or needs several serial devices.",
+    "datasheet": "https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "LCD1602 module",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit. 16x2 character LCD, pin header attached",
+    "comment": "Elegoo Mega kit. 16x2 character LCD, pin header attached. HD44780 driver, 5 V. Uses 6 pins in 4-bit mode (LiquidCrystal library). Needs a 10 kΩ pot on V0 for contrast (none on hand yet), or a PWM pin. An I2C backpack would cut it to 2 wires.",
+    "datasheet": "https://www.sparkfun.com/datasheets/LCD/HD44780.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "RC522 RFID module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. 13.56 MHz, SPI",
+    "comment": "Elegoo Mega kit. 13.56 MHz, SPI. 3.3 V supply ONLY (5 V can damage it). Its data pins work from 5 V boards for most people, but a level shifter is safer. MFRC522 library. On the Mega, SPI is D50-53. Reads MIFARE Classic and Ultralight-type cards and tags.",
+    "datasheet": "https://www.handsontec.com/dataspecs/RC522.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Mega prototype expansion module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Proto shield for the Mega",
+    "comment": "Elegoo Mega kit. Proto shield for the Mega. Solder pads that break out all the Mega pins, for semi-permanent circuits.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Breadboard power supply module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Plugs into a breadboard, 3.3 V / 5 V rails",
+    "comment": "Elegoo Mega kit. Plugs into a breadboard, 3.3 V / 5 V rails. Jumpers pick the voltage per rail. Feed it 6.5-12 V on the barrel jack or 5 V over USB. AMS1117 regulators: keep the total under ~500 mA, so no motors.",
+    "datasheet": "http://www.advanced-monolithic.com/pdf/ds1117.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "GY-521 module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. MPU-6050 accelerometer + gyro, I2C",
+    "comment": "Elegoo Mega kit. MPU-6050 accelerometer + gyro, I2C. Address 0x68, or 0x69 with AD0 high. Same default address as the DS1307 RTC: pull AD0 high to use both on one bus. Runs from 3.3-5 V (onboard regulator).",
+    "datasheet": "https://cdn.sparkfun.com/datasheets/Components/General%20IC/PS-MPU-6000A.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "SG90 servo",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit. 9 g micro servo",
+    "comment": "Elegoo Mega kit. 9 g micro servo, 4.8-6 V, about 1.8 kg·cm, ~180°. Wires: brown GND, red V+, orange signal (50 Hz, 1-2 ms pulse). One is OK on the Arduino 5 V pin; for several, use a separate 5-6 V supply with grounds tied together.",
+    "datasheet": "https://components101.com/sites/default/files/component_datasheet/SG90%20Servo%20Motor%20Datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Stepper motor (28BYJ-48)",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. 5 V geared unipolar; pairs with the ULN2003 driver",
+    "comment": "Elegoo Mega kit. 5 V geared unipolar stepper; pairs with the ULN2003 driver. About 2048 steps per output turn in full-step mode, slow (~15 rpm) but decent torque. Fine for dials, blinds, small turntables; too slow for CNC.",
+    "datasheet": "https://components101.com/sites/default/files/component_datasheet/28byj48-step-motor-datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "ULN2003 stepper motor driver module",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 7-channel Darlington driver, 5-12 V; IN1-IN4 to 4 Arduino pins for the 28BYJ-48. Each channel sinks up to ~500 mA and has a built-in flyback diode, so it can also switch relays, small motors or LED strips.",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "HC-SR501 PIR motion sensor module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 5-20 V supply, 3.3 V high output on motion. Two pots: sensitivity and on-time. Jumper picks single or repeat trigger. Give it about a minute to settle after power-up.",
+    "datasheet": "https://cdn-learn.adafruit.com/downloads/pdf/pir-passive-infrared-proximity-motion-sensor.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Sound sensor module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Microphone with analog and digital out",
+    "comment": "Elegoo Mega kit. Microphone with analog and digital out. LM393 comparator: the pot sets the digital trigger level. Good for detecting claps or loud noises, not for recording audio.",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/lm393.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Water level detection sensor module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Analog out",
+    "comment": "Elegoo Mega kit. Analog out. The traces corrode if powered all the time: power it from a digital pin and switch it on only while reading.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Ultrasonic sensor (HC-SR04)",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Distance sensor",
+    "comment": "Elegoo Mega kit. Distance sensor, about 2-400 cm. 5 V. Send a 10 µs pulse on TRIG, time the ECHO pulse (µs / 58 = cm). ECHO is 5 V: use a voltage divider before an ESP32 pin.",
+    "datasheet": "https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "DS1307 RTC module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Real-time clock, I2C",
+    "comment": "Elegoo Mega kit. Real-time clock, I2C. Address 0x68, the same as the GY-521 (see that entry). 5 V. Needs a coin cell to keep time when unplugged. Drifts a few seconds a day.",
+    "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1307.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Rotary encoder module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. With push button",
+    "comment": "Elegoo Mega kit. With push button. KY-040 style: CLK, DT, SW, +, GND. Endless rotation with clicks, good for menus and setpoints. Read CLK/DT with interrupts; SW needs INPUT_PULLUP.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "DHT11 temperature and humidity module",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 0-50 °C (±2 °C), 20-90% RH (±5%), one reading per second at most. One data pin; use the Adafruit DHT library.",
+    "datasheet": "https://components101.com/sites/default/files/component_datasheet/DHT11-Temperature-Sensor.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "IR receiver module",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 38 kHz IR receiver (VS1838B type). Use the IRremote library; pairs with the IR remote.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Joystick module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. 2-axis analog with push button",
+    "comment": "Elegoo Mega kit. 2-axis analog with push button. Two 10 kΩ pots (VRx, VRy) centered around 512 on a 10-bit ADC. The button (SW) needs INPUT_PULLUP.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "IR remote control",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit. Works with the IR receiver module",
+    "comment": "Elegoo Mega kit. Works with the IR receiver module. NEC protocol. Print each button's code once with IRremote and map them in your sketch.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "MAX7219 8x8 LED matrix module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 3 data wires (DIN, CLK, CS), 5 V. Modules daisy-chain for scrolling text. LedControl or MD_MAX72XX library.",
+    "datasheet": "https://cdn-shop.adafruit.com/datasheets/MAX7219.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "1-digit 7-segment display",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. Each segment needs its own resistor (220-330 Ω). Check common cathode vs common anode with the multimeter's diode mode before wiring.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "4-digit 7-segment display",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 12 pins, multiplexed: the sketch lights one digit at a time quickly. Use the SevSeg library and 8 resistors. A MAX7219 can drive it with fewer pins.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Passive buzzer",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Needs a tone signal (PWM)",
+    "comment": "Elegoo Mega kit. Needs a tone signal (PWM). Use tone(pin, freq) to play notes. Silent with plain DC, unlike an active buzzer.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "5V relay",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit. Bare relay, not a module",
+    "comment": "Elegoo Mega kit. Bare relay, not a module. Songle SRD-05VDC-SL-C type: 5 V coil (~70 mA, too much for a pin). Drive the coil from a ULN2003 channel (has the flyback diode) or an IRLZ44N plus a diode. Contacts are COM/NO/NC, fine for switching 12 V loads.",
+    "datasheet": "https://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Fan blade and 3-6V motor",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. Small brushed motor with a propeller. Switch it with an IRLZ44N or a ULN2003 channel, not a bare pin. Add a flyback diode if you use the MOSFET.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Membrane switch module",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. 4x4 keypad",
+    "comment": "Elegoo Mega kit. 4x4 keypad, 8 pins (4 rows, 4 columns). Keypad library. Good for code entry with the LCD.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "830 tie-point breadboard",
     "section": "parts",
     "quantity": 1,
-    "comment": "Elegoo Mega kit. Full size",
+    "comment": "Elegoo Mega kit. Full size. On some boards the power rails are split in the middle; check with the multimeter.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Resistor",
     "section": "parts",
     "quantity": 120,
-    "comment": "Elegoo Mega kit. Assorted values",
+    "comment": "Elegoo Mega kit. Assorted values, usually 10 Ω to 1 MΩ. Read the color bands or measure with the multimeter. Most useful: 220 Ω (LEDs), 1 kΩ, 10 kΩ (pull-ups, MOSFET gate pull-down).",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Tactile push button",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit",
+    "comment": "Elegoo Mega kit. 4 legs in two connected pairs (the pairs run along the longer side). Wire pin to GND and use INPUT_PULLUP; reads LOW when pressed. Debounce in code.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Red LED",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. About 2 V forward. 220 Ω on 5 V gives ~13 mA. Long leg is +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Yellow LED",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. About 2 V forward. 220 Ω on 5 V gives ~13 mA. Long leg is +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Blue LED",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. About 3 V forward. 220 Ω on 5 V gives ~9 mA. Long leg is +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Green LED",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. About 2-3 V forward. 220-330 Ω on 5 V. Long leg is +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "White LED",
     "section": "parts",
     "quantity": 5,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. About 3 V forward. 220 Ω on 5 V gives ~9 mA. Long leg is +.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "RGB LED",
     "section": "parts",
     "quantity": 2,
-    "comment": "Elegoo Mega kit. 5 mm",
+    "comment": "Elegoo Mega kit. 5 mm. 4 legs: the longest is the common pin (usually cathode in these kits, so it goes to GND; confirm with the multimeter). Each color needs its own resistor and a PWM pin for mixing.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "MS18 micro servo",
     "section": "parts",
     "quantity": 10,
-    "comment": "Amazon B072V529YD, 10-pack. Micro servo for RC planes and helicopters",
+    "comment": "Amazon B072V529YD, 10-pack. Micro servo for RC planes and helicopters. Same 3-wire hookup and signal as the SG90; check the wire colors. Power a group of them from a separate 5 V supply, not the Arduino.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "12AWG inline blade fuse holder",
     "section": "parts",
     "quantity": 4,
-    "comment": "Takes standard blade fuses. 12 V automotive/marine",
+    "comment": "Takes standard blade fuses. 12 V automotive/marine. Fit it close to the battery's + terminal. Pick the fuse to protect the wire: 12 AWG is good for about 20 A, so the 30/40 A fuses need heavier wire.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "5A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually tan. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "7.5A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually brown. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "10A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually red. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "15A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually blue. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "20A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually yellow. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "30A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually green. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "40A blade fuse",
     "section": "parts",
     "quantity": 5,
-    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit",
+    "comment": "Standard (ATO/ATC) blade fuse, 12 V automotive/marine. From the inline fuse holder kit. Usually orange. Size it to the wire, not the load: it protects the wire from overheating.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "IRLZ44N MOSFET",
     "section": "parts",
     "quantity": 12,
-    "comment": "N-channel logic level, 55 V 47 A, TO-220. Low on-resistance, switches fully from a 5 V Arduino pin",
+    "comment": "N-channel logic level, 55 V 47 A, TO-220. Low on-resistance, switches fully from a 5 V Arduino pin. Pins (front, left to right): Gate, Drain, Source. Use low-side: Source to GND, load between + and Drain. 100-220 Ω gate resistor, 10 kΩ gate-to-GND. Flyback diode across motors, solenoids and relay coils. Only partly on at 3.3 V (ESP32).",
+    "datasheet": "https://www.infineon.com/dgdl/irlz44npbf.pdf?fileId=5546d462533600a40153567217c32725",
     "updated": "2026-12-02"
   },
   {
     "name": "GT2 timing belt",
     "section": "parts",
     "quantity": 8,
-    "comment": "GT2 pulley set. 6 mm wide, mixed lengths",
+    "comment": "GT2 pulley set. 6 mm wide, mixed lengths. 2 mm tooth pitch. With the 20-tooth pulleys one turn moves the belt 40 mm, so a 200-step motor at 1/16 microstepping = 80 steps/mm (GRBL $100/$101).",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "GT2 20-tooth pulley",
     "section": "parts",
     "quantity": 8,
-    "comment": "GT2 pulley set. For 6 mm belt. Listing says 6 mm bore; check against your motor shaft",
+    "comment": "GT2 pulley set. For 6 mm belt. Listing says 6 mm bore; check against your motor shaft. NEMA 17 shafts are 5 mm. 40 mm of belt per turn. Tighten the grub screw on the flat of the shaft.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "GT2 belt tensioner spring",
     "section": "parts",
     "quantity": 4,
-    "comment": "GT2 pulley set. Torsion spring",
+    "comment": "GT2 pulley set. Torsion spring. Clips onto the belt to take up slack. A printed or screw tensioner holds position better for accurate CNC/plotter axes.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "Allen wrench for GT2 pulleys",
     "section": "tools",
     "quantity": 1,
-    "comment": "GT2 pulley set. For the pulley set screws",
+    "comment": "GT2 pulley set. For the pulley set screws.",
+    "datasheet": "",
     "updated": "2026-12-02"
   },
   {
     "name": "MG996R servo",
     "section": "parts",
     "quantity": 8,
-    "comment": "55 g metal gear digital servo. Standard size",
+    "comment": "55 g metal gear digital servo. Standard size. 4.8-7.2 V, about 10 kg·cm. Can draw 1-2.5 A at stall, so never power it from the Arduino: use an LM2596 set to 6 V with grounds tied. Good for robot-arm joints.",
+    "datasheet": "https://www.electronicoscaldas.com/datasheet/MG996R_Tower-Pro.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "LM2596 buck converter",
     "section": "parts",
     "quantity": 5,
-    "comment": "Adjustable step-down: 3-40 V in, 1.5-35 V out. Set the output with the trim pot",
+    "comment": "Adjustable step-down: 3-40 V in, 1.5-35 V out. Set the output with the trim pot. Up to ~2 A continuous (3 A peak with cooling). Input must be ~1.5 V above the output. Set the voltage with the multimeter before connecting a load. Good for 12 V battery to 5 V logic or 6 V servos.",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
     "updated": "2026-12-02"
   },
   {
     "name": "Micro limit switch (V-153-1C25)",
     "section": "parts",
     "quantity": 10,
-    "comment": "SPDT snap action, 3 pin (COM, NO, NC). Lever arm. For endstops",
+    "comment": "SPDT snap action, 3 pin (COM, NO, NC). Lever arm. For endstops. Omron V-series size. For the CNC shield: COM to GND and NC to the endstop pin, so a broken wire also reads as triggered.",
+    "datasheet": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-v.pdf",
     "updated": "2026-12-02"
   }
 ]
