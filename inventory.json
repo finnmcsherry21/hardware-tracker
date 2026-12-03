@@ -1,5 +1,12 @@
 [
   {
+    "name": "Mini Screwdriver kit",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Jorest",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Stud Finder",
     "section": "tools",
     "quantity": 1,
