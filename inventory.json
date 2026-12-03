@@ -1342,5 +1342,13 @@
     "comment": "SPDT snap action, 3 pin (COM, NO, NC). Lever arm. For endstops. Omron V-series size. For the CNC shield: COM to GND and NC to the endstop pin, so a broken wire also reads as triggered.",
     "datasheet": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-v.pdf",
     "updated": "2026-12-02"
+  },
+  {
+    "name": "LILYGO T5 V2.4 2.13\" e-paper ESP32",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Q299-A, DEPG0213BN display (250x122, black/white). ESP32, 4 MB flash, no PSRAM, CH9102 USB driver. Display SPI: MOSI 23, SCLK 18, CS 5, DC 17, RST 16, BUSY 4; GPIO12 switches display power (V2.4). microSD on 13/14/15/2: remove the card to upload. Battery ADC 35, button 39. ~30 uA deep sleep. GxEPD2 or the LILYGO examples.",
+    "datasheet": "https://github.com/Xinyuan-LilyGO/LilyGo-T5-Epaper-Series",
+    "updated": "2026-12-03"
   }
 ]
