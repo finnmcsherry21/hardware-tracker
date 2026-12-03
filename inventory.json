@@ -1,5 +1,12 @@
 [
   {
+    "name": "5A, 9-12.6V Battery",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Rechargable Lithium ion. 5200 mAh, 58 Wh. KBT12-52A-01. DC5521 Connector and bare leads",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "1500 mAh, 9.6V Battery",
     "section": "parts",
     "quantity": 1,
