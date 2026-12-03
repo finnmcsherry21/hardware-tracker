@@ -1,5 +1,12 @@
 [
   {
+    "name": "Microsteppers for CNC shield",
+    "section": "parts",
+    "quantity": 20,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "ada65 breadboard",
     "section": "parts",
     "quantity": 2,
