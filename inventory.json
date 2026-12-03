@@ -1,5 +1,12 @@
 [
   {
+    "name": "Wire Cutter/Stripper",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "WGGE",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Multimeter",
     "section": "tools",
     "quantity": 1,
