@@ -1,5 +1,12 @@
 [
   {
+    "name": "Stepper Motor Driver",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "HiLetgo A4988",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "3000 mAh, 3.7 V Battery",
     "section": "parts",
     "quantity": 4,
