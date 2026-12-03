@@ -1,5 +1,12 @@
 [
   {
+    "name": "Arduino Uno R3",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "1000 uF Capacitor",
     "section": "parts",
     "quantity": 10,
