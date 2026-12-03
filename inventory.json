@@ -1,5 +1,12 @@
 [
   {
+    "name": "USB-A to Male Tamiya connector",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "ESP32 DEVKIT V1 TYPE-C",
     "section": "parts",
     "quantity": 1,
