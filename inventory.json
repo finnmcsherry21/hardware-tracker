@@ -1,5 +1,12 @@
 [
   {
+    "name": "1500 mAh, 9.6V Battery",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Geilienergy. Tamiya connector",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "DC Barrel Jack to wires",
     "section": "parts",
     "quantity": 1,
