@@ -7,26 +7,76 @@
 })(typeof globalThis === "object" ? globalThis : this, function () {
   "use strict";
 
+  // Sections in display order. "one"/"many" are used in counts and labels.
+  var SECTIONS = [
+    { id: "parts", label: "Parts", one: "part", many: "parts", example: "e.g. M3x8 socket head screw" },
+    { id: "tools", label: "Tools", one: "tool", many: "tools", example: "e.g. Soldering iron" },
+    { id: "gear", label: "Gear", one: "item", many: "items", example: "e.g. Bench power supply" },
+  ];
+  var DEFAULT_SECTION = "parts";
+
   var SEED = [
     {
       name: "Arduino Nano",
+      section: "parts",
       quantity: 2,
       comment: "Example item - delete me",
       updated: "2026-12-01",
     },
     {
       name: "SG90 servo",
+      section: "parts",
       quantity: 4,
       comment: "Example item - delete me",
       updated: "2026-12-01",
     },
     {
       name: "M3x8 socket head screw",
+      section: "parts",
       quantity: 25,
       comment: "Example item - delete me",
       updated: "2026-12-01",
     },
+    {
+      name: "Soldering iron",
+      section: "tools",
+      quantity: 1,
+      comment: "Example item - delete me",
+      updated: "2026-12-01",
+    },
+    {
+      name: "Safety glasses",
+      section: "gear",
+      quantity: 2,
+      comment: "Example item - delete me",
+      updated: "2026-12-01",
+    },
   ];
+
+  function sectionInfo(id) {
+    for (var i = 0; i < SECTIONS.length; i++) {
+      if (SECTIONS[i].id === id) return SECTIONS[i];
+    }
+    return SECTIONS[0];
+  }
+
+  // Accepts "tools", "Tool", " GEAR " and so on. Returns null for anything else.
+  function parseSection(value) {
+    if (value == null || value === "") return DEFAULT_SECTION;
+    if (typeof value !== "string") return null;
+    var key = value.trim().toLowerCase();
+    if (!key) return DEFAULT_SECTION;
+    for (var i = 0; i < SECTIONS.length; i++) {
+      var s = SECTIONS[i];
+      if (key === s.id || key === s.label.toLowerCase() || key === s.one || key === s.id.replace(/s$/, "")) return s.id;
+    }
+    return null;
+  }
+
+  function countLabel(section, count) {
+    var info = sectionInfo(section);
+    return count + " " + (count === 1 ? info.one : info.many);
+  }
 
   function cleanName(value) {
     if (typeof value !== "string") return "";
@@ -73,10 +123,10 @@
 
   function normalize(data) {
     if (!Array.isArray(data)) {
-      throw new Error("inventory.json should be a list of parts.");
+      throw new Error("inventory.json should be a list of items.");
     }
     return data.map(function (row, index) {
-      var where = "Part " + (index + 1);
+      var where = "Item " + (index + 1);
       if (!row || typeof row !== "object" || Array.isArray(row)) {
         throw new Error(where + " should be an object with a name, quantity, and comment.");
       }
@@ -97,6 +147,10 @@
       if (comment.length > 400) {
         throw new Error(where + ' ("' + name + '") has a comment longer than 400 characters.');
       }
+      var section = parseSection(row.section);
+      if (section === null) {
+        throw new Error(where + ' ("' + name + '") has a section that should be parts, tools, or gear.');
+      }
       var updated = "";
       if (row.updated != null && row.updated !== "") {
         if (typeof row.updated !== "string" || !isIsoDate(row.updated)) {
@@ -104,7 +158,7 @@
         }
         updated = row.updated;
       }
-      return { name: name, quantity: quantity, comment: comment, updated: updated };
+      return { name: name, section: section, quantity: quantity, comment: comment, updated: updated };
     });
   }
 
@@ -122,6 +176,7 @@
     var clean = items.map(function (item) {
       var out = {
         name: item.name,
+        section: parseSection(item.section) || DEFAULT_SECTION,
         quantity: item.quantity,
         comment: item.comment || "",
       };
@@ -148,6 +203,11 @@
   }
 
   return {
+    SECTIONS: SECTIONS,
+    DEFAULT_SECTION: DEFAULT_SECTION,
+    sectionInfo: sectionInfo,
+    parseSection: parseSection,
+    countLabel: countLabel,
     SEED: SEED,
     cleanName: cleanName,
     cleanComment: cleanComment,

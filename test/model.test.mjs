@@ -9,10 +9,31 @@ const require = createRequire(import.meta.url);
 const model = require("../model.js");
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-test("seed file matches the serializer", () => {
+test("inventory.json is valid and the examples round-trip", () => {
   const file = fs.readFileSync(path.join(root, "inventory.json"), "utf8");
-  assert.equal(file, model.serialize(model.SEED));
+  assert.ok(Array.isArray(model.parseInventory(file)));
   assert.deepEqual(model.normalize(model.SEED), model.SEED);
+  assert.deepEqual(model.parseInventory(model.serialize(model.SEED)), model.SEED);
+});
+
+test("sections: parts, tools, gear, and old files default to parts", () => {
+  assert.deepEqual(model.SECTIONS.map((s) => s.id), ["parts", "tools", "gear"]);
+  assert.equal(model.parseSection(undefined), "parts");
+  assert.equal(model.parseSection(""), "parts");
+  assert.equal(model.parseSection(" Tools "), "tools");
+  assert.equal(model.parseSection("tool"), "tools");
+  assert.equal(model.parseSection("GEAR"), "gear");
+  assert.equal(model.parseSection("part"), "parts");
+  assert.equal(model.parseSection("snacks"), null);
+  assert.equal(model.parseSection(3), null);
+  const [old] = model.normalize([{ name: "M3 nut", quantity: 8, comment: "" }]);
+  assert.equal(old.section, "parts");
+  assert.throws(() => model.normalize([{ name: "x", section: "snacks", quantity: 1 }]), /parts, tools, or gear/);
+  const text = model.serialize([{ name: "Multimeter", section: "Tool", quantity: 1, comment: "" }]);
+  assert.match(text, /"section": "tools"/);
+  assert.equal(model.countLabel("tools", 1), "1 tool");
+  assert.equal(model.countLabel("gear", 3), "3 items");
+  assert.equal(model.countLabel("parts", 0), "0 parts");
 });
 
 test("parseQuantity accepts whole numbers and rejects the rest", () => {
@@ -35,11 +56,11 @@ test("names collapse whitespace and duplicates ignore case", () => {
 });
 
 test("normalize rejects a bad file and keeps a hand-written part", () => {
-  assert.throws(() => model.normalize({ name: "nope" }), /list of parts/);
+  assert.throws(() => model.normalize({ name: "nope" }), /list of items/);
   assert.throws(() => model.parseInventory("{"), /valid JSON/);
   assert.throws(() => model.normalize([{ name: "Bolt", quantity: -2, comment: "" }]), /whole number/);
   const parsed = model.normalize([{ name: "  M3 nut ", quantity: "8", comment: " spare " }]);
-  assert.deepEqual(parsed, [{ name: "M3 nut", quantity: 8, comment: "spare", updated: "" }]);
+  assert.deepEqual(parsed, [{ name: "M3 nut", section: "parts", quantity: 8, comment: "spare", updated: "" }]);
   assert.equal(model.serialize(parsed).includes("updated"), false);
 });
 
@@ -52,7 +73,7 @@ test("dates", () => {
 });
 
 test("search matches name or comment", () => {
-  const [nano, servo, screw] = model.SEED;
+  const [nano, servo, screw] = model.SEED.filter((item) => item.section === "parts");
   assert.equal(model.matches(nano, " NANO "), true);
   assert.equal(model.matches(servo, "sg90"), true);
   assert.equal(model.matches(screw, "socket head"), true);

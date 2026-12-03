@@ -1,6 +1,12 @@
 # Hardware tracker
 
-A single-page list of the parts you have for Arduino and mechatronics projects. Each part has a name, a quantity, and a comment.
+A single-page list of what you have for Arduino and mechatronics projects, in three sections:
+
+- **Parts** — things that go into a build: boards, servos, screws, wire.
+- **Tools** — things you build with: soldering iron, multimeter, crimpers.
+- **Gear** — everything else on the bench: power supply, safety glasses, storage bins.
+
+Each entry has a name, a quantity, and a comment.
 
 The list is the file `inventory.json` in this repository. That file is the source of truth. This page edits it. An assistant can read the same file from GitHub when putting together a bill of materials, and skip parts you already have.
 
@@ -73,20 +79,29 @@ To update the repo by hand: on GitHub, open `inventory.json`, click the pencil, 
 
 ## The data file
 
-`inventory.json` is a list. One object per part. Names are written the way you would say them out loud.
+`inventory.json` is a list. One object per item. Names are written the way you would say them out loud.
 
 ```json
 [
   {
     "name": "Arduino Nano",
+    "section": "parts",
     "quantity": 2,
-    "comment": "Example item - delete me",
+    "comment": "",
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "Soldering iron",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Pinecil",
     "updated": "2026-12-01"
   }
 ]
 ```
 
-- **name** — what you call the part. Required.
+- **name** — what you call it. Required. Names are unique across all sections.
+- **section** — `parts`, `tools`, or `gear`. An entry without one counts as `parts`, so older files still load.
 - **quantity** — how many you have. A whole number, 0 or more.
 - **comment** — any short note. `""` if you have nothing to say.
 - **updated** — the date the page last changed that part, `YYYY-MM-DD`. The page fills this in. You don't edit it.
@@ -101,14 +116,17 @@ If the repository is public, anyone can read the file. They cannot change it wit
 
 ## Using the page
 
-- Add a part with the form at the top. Be specific: `M3x8 socket head screw`, `Arduino Nano`, `SG90 servo`.
-- The search box filters by name and comment as you type.
+- Pick **Parts**, **Tools**, or **Gear** at the top. The page remembers the last one you used.
+- Add an item with the form. It goes into the section you're on. Be specific: `M3x8 socket head screw`, `Arduino Nano`, `SG90 servo`.
+- The search box filters the current section by name and comment as you type. If nothing matches but something in another section does, the page says where.
+- To move an item to another section, use the menu next to **Delete**.
 - **+** and **−** change the quantity. You can also type a number.
 - Edit the name or the comment in place. Click away, or press Enter, to finish. Escape puts the field back.
-- **Delete**, then **Confirm**, removes a part. Click somewhere else, or press Escape, to cancel.
-- With a token saved, edits are written to `inventory.json` shortly after you stop making changes.
-
-The three parts already in the file are examples. Delete them when you add real ones.
+- **Delete**, then **Confirm**, removes an item. Click somewhere else, or press Escape, to cancel.
+- With a token saved, edits are written to `inventory.json` about a second after you stop making changes. The status line says **Saved to GitHub** when the commit lands.
+- If a save fails because of the network or GitHub, the page tries again on its own, and again when the connection comes back. Your edits stay in this browser until then.
+- If you try to close the tab while a save is still pending, the browser asks first.
+- Without a token, the status line says your edits are only in this browser. They are not in `inventory.json` until you set up saving (or export and commit the file by hand).
 
 ## If you are changing the code
 

@@ -14,6 +14,8 @@ test("the page is a static site with the editing controls", () => {
     "add-name",
     "add-qty",
     "add-comment",
+    "add-submit",
+    "tabs",
     "search",
     "list",
     "count",
@@ -29,6 +31,9 @@ test("the page is a static site with the editing controls", () => {
     "import-file",
   ]) {
     assert.match(html, new RegExp('id="' + id + '"'));
+  }
+  for (const section of ["parts", "tools", "gear"]) {
+    assert.match(html, new RegExp('data-section="' + section + '"'));
   }
   assert.match(html, /styles\.css/);
   assert.match(html, /model\.js/);

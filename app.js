@@ -8,6 +8,8 @@
   var TOKEN_KEY = "hardware-tracker.token";
   var REPO_KEY = "hardware-tracker.repo";
   var CACHE_KEY = "hardware-tracker.cache";
+  var SECTION_KEY = "hardware-tracker.section";
+  var RETRY_MS = 15000;
   var DEFAULT_REPO = {
     owner: "finnmcsherry21",
     repo: "hardware-tracker",
@@ -25,6 +27,8 @@
   var saveTimer = 0;
   var hideFlushStarted = false;
   var armed = null;
+  var retryTimer = 0;
+  var activeSection = model ? model.DEFAULT_SECTION : "parts";
 
   var statusEl = document.getElementById("status");
   var noticeEl = document.getElementById("notice");
@@ -53,6 +57,10 @@
   var exportButton = document.getElementById("export");
   var importButton = document.getElementById("import-button");
   var importInput = document.getElementById("import-file");
+  var tabsEl = document.getElementById("tabs");
+  var addSubmit = document.getElementById("add-submit");
+  var addHeading = document.getElementById("add-heading");
+  var searchLabel = document.getElementById("search-label");
 
   if (!model || !github || !statusEl || !listEl) {
     if (noticeEl) {
@@ -149,7 +157,8 @@
       if (mode === "saving") text = "Saving…";
       else if (mode === "saved") text = "Saved to GitHub";
       else if (mode === "error") text = "Couldn't save to GitHub.";
-      else if (dirty) text = "Not saved to the file yet";
+      else if (dirty && getToken()) text = "Not saved to GitHub yet";
+      else if (dirty) text = "Only saved in this browser. Set up saving to keep it on GitHub.";
       else if (getToken()) text = "Loaded from GitHub";
       else text = "Not saving to GitHub yet";
     }
@@ -180,8 +189,31 @@
     noticeEl.textContent = message;
   }
 
-  function partsLabel(count) {
-    return count === 1 ? "1 part" : count + " parts";
+  function inSection(section) {
+    return items.filter(function (item) {
+      return item.section === section;
+    });
+  }
+
+  function updateTabs() {
+    var tabs = tabsEl.querySelectorAll(".tab");
+    for (var i = 0; i < tabs.length; i++) {
+      var id = tabs[i].dataset.section;
+      tabs[i].setAttribute("aria-pressed", id === activeSection ? "true" : "false");
+      tabs[i].querySelector(".tab-count").textContent = String(inSection(id).length);
+    }
+  }
+
+  function updateSectionText() {
+    var info = model.sectionInfo(activeSection);
+    var noun = activeSection === "gear" ? "gear" : info.one;
+    addSubmit.textContent = "Add " + noun;
+    addHeading.textContent = "Add " + noun;
+    addName.placeholder = info.example;
+    searchLabel.textContent = "Search " + info.label.toLowerCase();
+    listEl.setAttribute("aria-label", info.label);
+    emptyEl.textContent =
+      "No " + info.label.toLowerCase() + " yet. Add " + (activeSection === "gear" ? "some" : "one") + " above.";
   }
 
   function updateCount() {
@@ -191,11 +223,30 @@
     for (var i = 0; i < rows.length; i++) {
       if (!rows[i].hidden) shown++;
     }
-    if (!query) countEl.textContent = partsLabel(items.length);
+    var total = inSection(activeSection).length;
+    if (!query) countEl.textContent = model.countLabel(activeSection, total);
     else if (shown === 0) countEl.textContent = "No matches";
-    else countEl.textContent = shown + " of " + items.length;
-    emptyEl.hidden = items.length !== 0;
-    noMatchesEl.hidden = !(query && items.length > 0 && shown === 0);
+    else countEl.textContent = shown + " of " + total;
+    emptyEl.hidden = total !== 0 || !!query;
+    var noMatch = !!query && shown === 0;
+    noMatchesEl.hidden = !noMatch;
+    if (noMatch) {
+      var info = model.sectionInfo(activeSection);
+      var elsewhere = model.SECTIONS.filter(function (s) {
+        return s.id !== activeSection;
+      })
+        .map(function (s) {
+          var n = items.filter(function (item) {
+            return item.section === s.id && model.matches(item, query);
+          }).length;
+          return n ? n + " in " + s.label : "";
+        })
+        .filter(Boolean);
+      noMatchesEl.textContent =
+        "No " + info.label.toLowerCase() + " match that search." +
+        (elsewhere.length ? " Found " + elsewhere.join(", ") + "." : "");
+    }
+    updateTabs();
   }
 
   function applyFilter() {
@@ -203,9 +254,17 @@
     var rows = listEl.querySelectorAll(".item");
     for (var i = 0; i < rows.length; i++) {
       var item = items[Number(rows[i].dataset.index)];
-      rows[i].hidden = !(item && model.matches(item, query));
+      rows[i].hidden = !(item && item.section === activeSection && model.matches(item, query));
     }
     updateCount();
+  }
+
+  function setSection(next) {
+    activeSection = model.parseSection(next) || model.DEFAULT_SECTION;
+    storageSet(SECTION_KEY, activeSection);
+    disarm();
+    updateSectionText();
+    applyFilter();
   }
 
   function disarm() {
@@ -284,12 +343,27 @@
     remove.className = "remove";
     remove.textContent = "Delete";
 
+    var move = document.createElement("select");
+    move.className = "move";
+    model.SECTIONS.forEach(function (s) {
+      var option = document.createElement("option");
+      option.value = s.id;
+      option.textContent = s.label;
+      move.appendChild(option);
+    });
+    move.value = item.section;
+
+    var actions = document.createElement("div");
+    actions.className = "actions";
+    actions.append(move, remove);
+
     function syncLabels() {
       commentInput.setAttribute("aria-label", "Comment for " + item.name);
       qtyInput.setAttribute("aria-label", "Quantity of " + item.name);
       minus.setAttribute("aria-label", "Decrease quantity of " + item.name);
       plus.setAttribute("aria-label", "Increase quantity of " + item.name);
       remove.setAttribute("aria-label", "Delete " + item.name);
+      move.setAttribute("aria-label", "Section for " + item.name);
     }
     syncLabels();
 
@@ -330,9 +404,10 @@
       var next = model.cleanName(nameInput.value);
       nameInput.value = next || item.name;
       if (!next || next === item.name) return;
-      if (model.duplicateOf(items, next, item)) {
+      var clash = model.duplicateOf(items, next, item);
+      if (clash) {
         nameInput.value = item.name;
-        setMode("error", "You already have a part with this name.");
+        setMode("error", "You already have " + clash.name + " in " + model.sectionInfo(clash.section).label + ".");
         return;
       }
       item.name = next;
@@ -412,7 +487,17 @@
       scheduleSave();
     });
 
-    li.append(nameInput, stepper, commentInput, remove);
+    move.addEventListener("change", function () {
+      var next = model.parseSection(move.value);
+      if (!next || next === item.section) return;
+      item.section = next;
+      item.updated = model.today();
+      setNotice("Moved " + item.name + " to " + model.sectionInfo(next).label + ".");
+      scheduleSave();
+      applyFilter();
+    });
+
+    li.append(nameInput, stepper, commentInput, actions);
     return li;
   }
 
@@ -439,8 +524,21 @@
     }, 800);
   }
 
+  function retryable(err) {
+    var status = err && err.status;
+    return !status || status === 409 || status === 429 || status >= 500;
+  }
+
+  function scheduleRetry() {
+    window.clearTimeout(retryTimer);
+    retryTimer = window.setTimeout(function () {
+      if (dirty && getToken() && !saving) void flushSave(false);
+    }, RETRY_MS);
+  }
+
   async function flushSave(keepalive) {
     window.clearTimeout(saveTimer);
+    window.clearTimeout(retryTimer);
     if (!getToken() || !dirty) return;
     if (saving) {
       pending = true;
@@ -469,7 +567,12 @@
         setMode("saved", "Saved to GitHub");
       }
     } catch (err) {
-      setMode("error", friendlyError(err));
+      if (retryable(err)) {
+        setMode("error", friendlyError(err) + " Trying again shortly.");
+        scheduleRetry();
+      } else {
+        setMode("error", friendlyError(err));
+      }
     } finally {
       saving = false;
       if (pending) {
@@ -594,6 +697,7 @@
       if (!file) {
         resultMessage("Connected. inventory.json isn't on that branch yet. Your next edit will create it.", "ok");
         renderStatus();
+        if (dirty) await flushSave(false);
         return;
       }
       var remoteItems;
@@ -611,6 +715,7 @@
         if (!keepLocal) {
           items = remoteItems;
           dirty = false;
+          savedText = remoteText;
           writeCache();
           renderList();
           setMode("saved", "Loaded from GitHub");
@@ -621,6 +726,7 @@
       }
       items = remoteItems;
       dirty = false;
+      savedText = remoteText;
       writeCache();
       renderList();
       setMode("saved", "Loaded from GitHub");
@@ -665,6 +771,7 @@
       });
       items = model.parseInventory(file.text);
       dirty = false;
+      savedText = model.serialize(items);
       storeRepo(target);
       writeCache();
       searchEl.value = "";
@@ -724,8 +831,9 @@
       addName.reportValidity();
       return;
     }
-    if (model.duplicateOf(items, name, null)) {
-      addName.setCustomValidity("You already have a part with this name.");
+    var clash = model.duplicateOf(items, name, null);
+    if (clash) {
+      addName.setCustomValidity("You already have " + clash.name + " in " + model.sectionInfo(clash.section).label + ".");
       addName.reportValidity();
       return;
     }
@@ -737,6 +845,7 @@
     }
     items.unshift({
       name: name,
+      section: activeSection,
       quantity: quantity,
       comment: model.cleanComment(addComment.value),
       updated: model.today(),
@@ -745,6 +854,7 @@
     addComment.value = "";
     addQty.value = "1";
     searchEl.value = "";
+    setNotice("");
     renderList();
     scheduleSave();
     addName.focus();
@@ -755,6 +865,27 @@
   });
   addQty.addEventListener("input", function () {
     addQty.setCustomValidity("");
+  });
+
+  tabsEl.addEventListener("click", function (event) {
+    var tab = event.target.closest ? event.target.closest(".tab") : null;
+    if (!tab) return;
+    setNotice("");
+    setSection(tab.dataset.section);
+  });
+
+  window.addEventListener("online", function () {
+    if (dirty && getToken()) void flushSave(false);
+  });
+
+  // Ask before closing while edits are still on their way to GitHub.
+  window.addEventListener("beforeunload", function (event) {
+    commitOpenField();
+    if (dirty && getToken()) {
+      void flushSave(true);
+      event.preventDefault();
+      event.returnValue = "";
+    }
   });
 
   searchEl.addEventListener("input", applyFilter);
@@ -856,6 +987,8 @@
   }
 
   async function boot() {
+    activeSection = model.parseSection(storageGet(SECTION_KEY)) || model.DEFAULT_SECTION;
+    updateSectionText();
     countEl.textContent = "Loading…";
     statusEl.textContent = "Loading…";
     var cache = readCache();
@@ -913,10 +1046,10 @@
         var filePage = location.protocol === "file:";
         setNotice(
           filePage
-            ? "This page was opened as a file, so the browser couldn't read inventory.json. Use the GitHub Pages link, or run python3 -m http.server in this folder. Showing the example parts."
-            : err && err.message && (err.message.indexOf("inventory.json") === 0 || err.message.indexOf("Part ") === 0)
+            ? "This page was opened as a file, so the browser couldn't read inventory.json. Use the GitHub Pages link, or run python3 -m http.server in this folder. Showing the examples."
+            : err && err.message && (err.message.indexOf("inventory.json") === 0 || err.message.indexOf("Item ") === 0)
               ? err.message
-              : "Couldn't read inventory.json, so these are the example parts."
+              : "Couldn't read inventory.json, so these are the examples."
         );
       }
       if (tokenProblem) setMode("error", tokenProblem);
