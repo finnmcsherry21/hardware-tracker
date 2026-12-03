@@ -1,5 +1,12 @@
 [
   {
+    "name": "Arduino Nano",
+    "section": "parts",
+    "quantity": 5,
+    "comment": "",
+    "updated": "2026-12-02"
+  },
+  {
     "name": "Stepper Motor Driver",
     "section": "parts",
     "quantity": 5,
