@@ -1288,12 +1288,68 @@
     "updated": "2026-12-02"
   },
   {
-    "name": "GT2 timing belt",
+    "name": "GT2 closed belt 110 mm",
     "section": "parts",
-    "quantity": 8,
-    "comment": "GT2 pulley set. 6 mm wide, mixed lengths. 2 mm tooth pitch. With the 20-tooth pulleys one turn moves the belt 40 mm, so a 200-step motor at 1/16 microstepping = 80 steps/mm (GRBL $100/$101).",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 110: 110 mm long, 55 teeth (2 mm pitch); width not marked. On two 20-tooth pulleys, centers are 35 mm apart. 40 mm of belt per turn of a 20T pulley.",
     "datasheet": "",
-    "updated": "2026-12-02"
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 112 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 112: 112 mm long, 56 teeth (2 mm pitch); width not marked. On two 20-tooth pulleys, centers are 36 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 122 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 122: 122 mm long, 61 teeth (2 mm pitch); width not marked. On two 20-tooth pulleys, centers are 41 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 158 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 158: 158 mm long, 79 teeth (2 mm pitch); width not marked. On two 20-tooth pulleys, centers are 59 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 200 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 200: 200 mm long, 100 teeth (2 mm pitch); width not marked. On two 20-tooth pulleys, centers are 80 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 280 mm x 6 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 280-6: 280 mm long, 140 teeth (2 mm pitch), 6 mm wide. On two 20-tooth pulleys, centers are 120 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 300 mm x 6 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 300-6: 300 mm long, 150 teeth (2 mm pitch), 6 mm wide. On two 20-tooth pulleys, centers are 130 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "GT2 closed belt 400 mm x 6 mm",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "Closed loop, labeled 400-6: 400 mm long, 200 teeth (2 mm pitch), 6 mm wide. On two 20-tooth pulleys, centers are 180 mm apart. 40 mm of belt per turn of a 20T pulley.",
+    "datasheet": "",
+    "updated": "2026-12-04"
   },
   {
     "name": "GT2 20-tooth pulley",
@@ -1380,6 +1436,14 @@
     "section": "tools",
     "quantity": 1,
     "comment": "Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 4060 Laptop GPU (8 GB) + Iris Xe, ~1 TB SSD, Windows 64-bit, no touch/pen. Runs SolidWorks 2026, Bambu Studio and the Arduino/ESP32 toolchains. Use the RTX GPU for CAD and slicing.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "Deep groove ball bearing 6007 (35x62x14 mm)",
+    "section": "parts",
+    "quantity": 1,
+    "comment": "35 mm ID x 62 mm OD x 14 mm wide: standard 6007 size. Roughly 16 kN dynamic rating, far more than any printed part can load it. Good for an arm base, shoulder joint or turntable: put a 35 mm hub through it and seat the 62 mm OD in a printed pocket (test-print ~62.1 mm for a press fit).",
     "datasheet": "",
     "updated": "2026-12-04"
   }
