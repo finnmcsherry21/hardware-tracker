@@ -1366,5 +1366,13 @@
     "comment": "uxcell, carbon steel. 8 mm bore x 15 mm OD x 24 mm long; rides on 8 mm hardened/chromed rod (common 3D printer and CNC axis size). Typical LM8UU ratings ~265 N dynamic, ~400 N static. For printed mounts, model a 15 mm bore with a slight press or a clamp; use two per rod, spaced apart, to resist tilting. Keep lightly greased.",
     "datasheet": "",
     "updated": "2026-12-04"
+  },
+  {
+    "name": "Bambu Lab P2S 3D printer",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Enclosed CoreXY FDM printer, 256 x 256 x 256 mm build volume. For drive and arm parts: PETG or ABS/ASA for strength and heat; PLA for quick fit tests. Print a hole/pin tolerance test before bearing and insert pockets. Bambu Studio slicer.",
+    "datasheet": "",
+    "updated": "2026-12-04"
   }
 ]
