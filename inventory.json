@@ -1446,5 +1446,13 @@
     "comment": "35 mm ID x 62 mm OD x 14 mm wide: standard 6007 size. Roughly 16 kN dynamic rating, far more than any printed part can load it. Good for an arm base, shoulder joint or turntable: put a 35 mm hub through it and seat the 62 mm OD in a printed pocket (test-print ~62.1 mm for a press fit).",
     "datasheet": "",
     "updated": "2026-12-04"
+  },
+  {
+    "name": "Dowel pin 2x10 mm (uxcell)",
+    "section": "parts",
+    "quantity": 100,
+    "comment": "uxcell, bearing steel, 2 mm dia x 10 mm long, 100 pack. Uses: ring pins for small printed cycloidal drives (36 go in the 35:1 NEMA 17 gearbox), hinge pins, alignment pins. Printed holes: ~2.0 mm for a light press (test first), 2.2 mm to slide.",
+    "datasheet": "",
+    "updated": "2026-12-05"
   }
 ]
