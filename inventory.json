@@ -1350,5 +1350,13 @@
     "comment": "Q299-A, DEPG0213BN display (250x122, black/white). ESP32, 4 MB flash, no PSRAM, CH9102 USB driver. Display SPI: MOSI 23, SCLK 18, CS 5, DC 17, RST 16, BUSY 4; GPIO12 switches display power (V2.4). microSD on 13/14/15/2: remove the card to upload. Battery ADC 35, button 39. ~30 uA deep sleep. GxEPD2 or the LILYGO examples.",
     "datasheet": "https://github.com/Xinyuan-LilyGO/LilyGo-T5-Epaper-Series",
     "updated": "2026-12-03"
+  },
+  {
+    "name": "Brass cylinder, marked 0815 (7.5x10 mm)",
+    "section": "parts",
+    "quantity": 10,
+    "comment": "Unidentified brass part, about 7.5 mm diameter by 10 mm tall, labeled 0815. The size matches an M5 heat-set insert (or a knurled insert or standoff). Check whether it is threaded and what screw fits before designing around it. If it is an M5 insert, model a ~6.4 mm hole about 11 mm deep and press it in with the soldering iron.",
+    "datasheet": "",
+    "updated": "2026-12-04"
   }
 ]
