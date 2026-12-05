@@ -261,6 +261,19 @@
       rows[i].hidden = !(item && item.section === activeSection && model.matches(item, query));
     }
     updateCount();
+    fitComments();
+  }
+
+  // Comments wrap onto as many lines as they need instead of being cut off.
+  function fitComment(el) {
+    if (!el.offsetParent) return; // hidden rows have no size; they are fitted when shown
+    el.style.height = "auto";
+    el.style.height = el.scrollHeight + 2 + "px";
+  }
+
+  function fitComments() {
+    var els = listEl.querySelectorAll(".comment-input");
+    for (var i = 0; i < els.length; i++) fitComment(els[i]);
   }
 
   function setSection(next) {
@@ -309,8 +322,9 @@
     nameInput.setAttribute("aria-label", "Name");
     nameInput.enterKeyHint = "done";
 
-    var commentInput = document.createElement("input");
+    var commentInput = document.createElement("textarea");
     commentInput.className = "comment-input";
+    commentInput.rows = 1;
     commentInput.value = item.comment;
     commentInput.maxLength = 400;
     commentInput.placeholder = "Comment";
@@ -465,12 +479,14 @@
         item.comment = commentInput.value;
         item.updated = model.today();
       }
+      fitComment(commentInput);
       scheduleSave();
     });
 
     commentInput.addEventListener("change", function () {
-      var next = model.cleanComment(commentInput.value);
+      var next = model.cleanComment(commentInput.value.replace(/\s*[\r\n]+\s*/g, " "));
       commentInput.value = next;
+      fitComment(commentInput);
       if (next === originalComment()) {
         item.comment = originalComment();
         item.updated = commentInput.dataset.updated || "";
@@ -947,6 +963,12 @@
     if (!tab) return;
     setNotice("");
     setSection(tab.dataset.section);
+  });
+
+  var fitTimer = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(fitComments, 100);
   });
 
   window.addEventListener("online", function () {

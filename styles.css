@@ -328,7 +328,8 @@ button.primary:hover { background: var(--accent-dark); }
 
 .item:hover { border-color: #d9cfc4; }
 
-.item input {
+.item input,
+.item textarea {
   width: 100%;
   min-width: 0;
   border: 1px solid transparent;
@@ -337,9 +338,11 @@ button.primary:hover { background: var(--accent-dark); }
   padding: 0.28rem 0.35rem;
 }
 
-.item input:hover { border-color: var(--line); background: #fff; }
+.item input:hover,
+.item textarea:hover { border-color: var(--line); background: #fff; }
 
-.item input:focus {
+.item input:focus,
+.item textarea:focus {
   outline: none;
   border-color: var(--accent);
   background: #fff;
@@ -354,6 +357,14 @@ button.primary:hover { background: var(--accent-dark); }
 .comment-input {
   grid-area: comment;
   color: var(--ink);
+  display: block;
+  font: inherit;
+  line-height: 1.4;
+  resize: none;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  field-sizing: content;
 }
 
 .comment-input::placeholder,
