@@ -1352,10 +1352,18 @@
     "updated": "2026-12-03"
   },
   {
-    "name": "Brass cylinder, marked 0815 (7.5x10 mm)",
+    "name": "Brass part, marked 0815 (unidentified)",
     "section": "parts",
     "quantity": 10,
-    "comment": "Unidentified brass part, about 7.5 mm diameter by 10 mm tall, labeled 0815. The size matches an M5 heat-set insert (or a knurled insert or standoff). Check whether it is threaded and what screw fits before designing around it. If it is an M5 insert, model a ~6.4 mm hole about 11 mm deep and press it in with the soldering iron.",
+    "comment": "Unthreaded brass cylinder, roughly 7.5 mm across and 1 cm tall, marked 0815. Exact part not identified yet; measure with calipers (OD, length, any bore) to pin it down.",
+    "datasheet": "",
+    "updated": "2026-12-04"
+  },
+  {
+    "name": "LM8UU linear ball bearing (uxcell)",
+    "section": "parts",
+    "quantity": 2,
+    "comment": "uxcell, carbon steel. 8 mm bore x 15 mm OD x 24 mm long; rides on 8 mm hardened/chromed rod (common 3D printer and CNC axis size). Typical LM8UU ratings ~265 N dynamic, ~400 N static. For printed mounts, model a 15 mm bore with a slight press or a clamp; use two per rod, spaced apart, to resist tilting. Keep lightly greased.",
     "datasheet": "",
     "updated": "2026-12-04"
   }
