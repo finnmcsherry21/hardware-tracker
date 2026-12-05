@@ -1352,10 +1352,10 @@
     "updated": "2026-12-03"
   },
   {
-    "name": "Brass part, marked 0815 (unidentified)",
+    "name": "Brass bushing 8x10x15 mm (0815)",
     "section": "parts",
     "quantity": 10,
-    "comment": "Unthreaded brass cylinder, roughly 7.5 mm across and 1 cm tall, marked 0815. Exact part not identified yet; measure with calipers (OD, length, any bore) to pin it down.",
+    "comment": "Plain brass sleeve bushing, marked 0815 = 8 mm ID x 15 mm long; 10 mm OD. Measures ~8.5 mm ID loose: oilless/wrapped bushings close up to size when pressed into their housing. Slides on 8 mm rod as a low-cost alternative to LM8UU (more friction, but quiet and tolerant of dirt). For printed parts, press into a ~10.0 mm hole (test-print first) and keep the rod lightly oiled.",
     "datasheet": "",
     "updated": "2026-12-04"
   },
