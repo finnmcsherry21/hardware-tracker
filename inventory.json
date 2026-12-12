@@ -1,5 +1,13 @@
 [
   {
+    "name": "4.5mm BB ball",
+    "section": "parts",
+    "quantity": 500,
+    "comment": "",
+    "datasheet": "",
+    "updated": "2026-12-11"
+  },
+  {
     "name": "Encoders",
     "section": "parts",
     "quantity": 4,
