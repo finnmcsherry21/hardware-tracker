@@ -170,10 +170,10 @@
   {
     "name": "NEMA 17 Motor",
     "section": "parts",
-    "quantity": 3,
+    "quantity": 2,
     "comment": "Bipolar stepper, 1.8° per step (200 steps/rev), 5 mm shaft, M3 mounting holes on 31 mm centers. Model and current rating unknown: read the label and set the A4988 current to match. 4 wires = 2 coils; find the pairs with the multimeter's continuity beep.",
     "datasheet": "",
-    "updated": "2026-12-02"
+    "updated": "2026-12-12"
   },
   {
     "name": "Motor",
@@ -346,10 +346,10 @@
   {
     "name": "Bearings",
     "section": "parts",
-    "quantity": 5,
+    "quantity": 3,
     "comment": "608-series ball bearings rated ABEC-9, 8 mm inner diameter × 22 mm outer diameter × 7 mm width. Skateboard size. Good for printed idlers, turntables and spool holders on an M8 bolt or 8 mm rod.",
     "datasheet": "",
-    "updated": "2026-12-02"
+    "updated": "2026-12-12"
   },
   {
     "name": "CNC Shield",
@@ -1458,10 +1458,10 @@
   {
     "name": "Dowel pin 2x10 mm (uxcell)",
     "section": "parts",
-    "quantity": 100,
+    "quantity": 68,
     "comment": "uxcell, bearing steel, 2 mm dia x 10 mm long, 100 pack. Uses: ring pins for small printed cycloidal drives (36 go in the 35:1 NEMA 17 gearbox), hinge pins, alignment pins. Printed holes: ~2.0 mm for a light press (test first), 2.2 mm to slide.",
     "datasheet": "",
-    "updated": "2026-12-05"
+    "updated": "2026-12-12"
   },
   {
     "name": "Metric screw sizer (M2-M10, 4-120 mm)",
