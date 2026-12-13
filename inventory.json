@@ -187,9 +187,9 @@
     "name": "Large bearing",
     "section": "parts",
     "quantity": 1,
-    "comment": "1.25ish in ID, 2ish in OD, .5 in thickness. Measure with the calipers before designing around it.",
+    "comment": "62",
     "datasheet": "",
-    "updated": "2026-12-02"
+    "updated": "2026-12-13"
   },
   {
     "name": "NFC Tag",
