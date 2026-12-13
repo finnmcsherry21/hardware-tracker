@@ -1462,5 +1462,13 @@
     "comment": "uxcell, bearing steel, 2 mm dia x 10 mm long, 100 pack. Uses: ring pins for small printed cycloidal drives (36 go in the 35:1 NEMA 17 gearbox), hinge pins, alignment pins. Printed holes: ~2.0 mm for a light press (test first), 2.2 mm to slide.",
     "datasheet": "",
     "updated": "2026-12-05"
+  },
+  {
+    "name": "Metric screw sizer (M2-M10, 4-120 mm)",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Gauge for M2, M4, M6, M8 and M10 screws, lengths 4-120 mm in even steps. Drop a loose screw in to read its diameter and length before sorting it or adding it here. Screw length is measured under the head (full length for countersunk). For odd sizes (M2.5, M3, M5) use the bolt sizer or calipers.",
+    "datasheet": "",
+    "updated": "2026-12-12"
   }
 ]
