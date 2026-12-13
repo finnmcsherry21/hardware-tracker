@@ -347,9 +347,9 @@
     "name": "Bearings",
     "section": "parts",
     "quantity": 5,
-    "comment": "Bearings with 1 mm inner diameter × 22 mm outer diameter × 5 mm width.",
+    "comment": "608-series ball bearings rated ABEC-9, 8 mm inner diameter × 22 mm outer diameter × 7 mm width. Skateboard size. Good for printed idlers, turntables and spool holders on an M8 bolt or 8 mm rod.",
     "datasheet": "",
-    "updated": "2026-12-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "CNC Shield",
