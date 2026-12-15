@@ -1470,5 +1470,13 @@
     "comment": "Gauge for M2, M4, M6, M8 and M10 screws, lengths 4-120 mm in even steps. Drop a loose screw in to read its diameter and length before sorting it or adding it here. Screw length is measured under the head (full length for countersunk). For odd sizes (M2.5, M3, M5) use the bolt sizer or calipers.",
     "datasheet": "",
     "updated": "2026-12-12"
+  },
+  {
+    "name": "Dowel pin 5x30 mm stainless (wanted)",
+    "section": "parts",
+    "quantity": 0,
+    "comment": "WANTED, not yet purchased (qty 0). Buy 12-16 (enough for 2 gearbox builds). 5 mm dia x 30 mm stainless dowel pins, alternative/backup to the 6x30 mm 304 stainless uxcell dowels already owned (Amazon B07Z1K5L8M, 25-pack). For cycloidal gearbox V3 output pins.",
+    "datasheet": "",
+    "updated": "2026-12-14"
   }
 ]
