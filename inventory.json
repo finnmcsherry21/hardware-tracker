@@ -1437,7 +1437,15 @@
     "quantity": 1,
     "comment": "Enclosed CoreXY FDM printer, 256 x 256 x 256 mm build volume. For drive and arm parts: PETG or ABS/ASA for strength and heat; PLA for quick fit tests. Print a hole/pin tolerance test before bearing and insert pockets. Bambu Studio slicer.",
     "datasheet": "",
-    "updated": "2026-12-04"
+    "updated": "2026-12-14"
+  },
+  {
+    "name": "Bambu Lab AMS 2 Pro",
+    "section": "tools",
+    "quantity": 1,
+    "comment": "Automatic Material System for the P2S: 4 spool slots for multi-color/multi-material printing and auto filament switching, with built-in heated filament drying. Good for keeping PETG dry before printing arm parts.",
+    "datasheet": "",
+    "updated": "2026-12-14"
   },
   {
     "name": "Laptop (i9-13900H, RTX 4060)",
